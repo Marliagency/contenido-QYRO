@@ -1,7 +1,7 @@
 /**
  * CLI runner for individual modules.
  * Usage: npx tsx src/run-module.ts <module>
- * Modules: prompts | copy | branding | record | validate | check
+ * Modules: prompts | copy | branding | record | check | pack | fonts
  */
 import { loadEnv } from './utils/env-loader';
 import { createLogger } from './utils/logger';
@@ -38,9 +38,19 @@ async function main(): Promise<void> {
       await runPreflight();
       break;
     }
+    case 'pack': {
+      const { packContent } = await import('./pack');
+      await packContent();
+      break;
+    }
+    case 'fonts': {
+      const { ensureFonts } = await import('./utils/fonts');
+      await ensureFonts();
+      break;
+    }
     default:
       log.error(`Unknown module: ${module_}`);
-      log.info('Available: prompts | copy | branding | record | validate | check');
+      log.info('Available: prompts | copy | branding | record | check | pack | fonts');
       process.exit(1);
   }
 }

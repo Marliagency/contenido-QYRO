@@ -14,6 +14,8 @@ import { transcribeAudio, burnCaptions } from './captions/index';
 import { generateBrandingImages }     from './branding/index';
 import { validateAll }                from './validate/index';
 import { generateLifestylePrompts }   from './prompts/index';
+import { getCachedCopy }              from './utils/copy-cache';
+import { ensureFonts }                from './utils/fonts';
 import type { Copy }                   from './copy/index';
 
 const log = createLogger('produce');
@@ -113,6 +115,13 @@ export async function runPipeline(): Promise<void> {
     stats: { total_assets: 0, ready: 0, failed: 0, lifestyle_prompts: '' },
   };
 
+  // ── Step 0: Download fonts ───────────────────────────────────────────────
+  try {
+    await ensureFonts();
+  } catch (err) {
+    log.warn(`Font download failed (non-fatal): ${err instanceof Error ? err.message : String(err)}`);
+  }
+
   // ── Step 1: Generate lifestyle prompts (no APIs needed) ──────────────────
   log.info('\n[1/9] Generating lifestyle prompts...');
   try {
@@ -123,15 +132,35 @@ export async function runPipeline(): Promise<void> {
     log.error(`Prompts failed: ${err instanceof Error ? err.message : String(err)}`);
   }
 
-  // ── Step 2: Generate all copy ────────────────────────────────────────────
-  log.info('\n[2/9] Generating copy with Claude...');
+  // ── Step 2: Generate all copy (with cache) ──────────────────────────────
+  log.info('\n[2/9] Generating copy with Claude (cached if available)...');
+  const forceRegen = process.argv.includes('--force-copy');
   let allCopy: Copy[] = [];
   try {
-    allCopy = await generateAllCopy();
-    log.success(`Copy generated for ${allCopy.length} flows`);
+    const flows2 = ['onboarding', 'dashboard', 'ai-action'] as const;
+
+    for (const flowId of flows2) {
+      const cached = forceRegen ? null : getCachedCopy(flowId);
+      if (cached) {
+        allCopy.push(cached);
+      }
+    }
+
+    const uncachedFlows = flows2.filter(f =>
+      !allCopy.find(c => c.asset_id === f)
+    );
+
+    if (uncachedFlows.length > 0) {
+      const fresh = await generateAllCopy();
+      allCopy = [...allCopy, ...fresh.filter(c =>
+        uncachedFlows.includes(c.asset_id as typeof flows2[number])
+      )];
+    }
+
+    log.success(`Copy ready for ${allCopy.length} flows (${flows2.length - uncachedFlows.length} from cache)`);
   } catch (err) {
     log.error(`Copy generation failed: ${err instanceof Error ? err.message : String(err)}`);
-    log.warn('Continuing with placeholder copy...');
+    log.warn('Continuing without copy...');
   }
 
   // ── Step 3: Record app flows ─────────────────────────────────────────────
