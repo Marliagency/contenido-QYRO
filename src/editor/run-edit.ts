@@ -82,46 +82,52 @@ async function editVariant(
       `enable='between(t,${textStart},${textEnd})'`,
   ].filter(Boolean).join(',');
 
-  let args: string[];
-
   // Encoder flags: true CBR @ 8 Mbps (TikTok ≥6 Mbps)
   const encFlags = [
     '-c:v', 'libx264', '-preset', 'slow',
     '-b:v', '8000k', '-minrate', '8000k', '-maxrate', '8000k', '-bufsize', '8000k',
     '-x264opts', 'nal-hrd=cbr:force-cfr=1',
     '-pix_fmt', 'yuv420p',
-  ];
-  // Silent audio track normalized to -14 LUFS target
-  const audioFlags = [
-    '-f', 'lavfi', '-i', `sine=frequency=0:sample_rate=44100:duration=${duration}`,
-    '-af', 'loudnorm=I=-14:TP=-1:LRA=11',
     '-c:a', 'aac', '-b:a', '192k',
   ];
 
+  // Ambient audio inline in filter_complex: 3 sine oscillators → ~190kbps AAC.
+  // sine=0 / aevalsrc=0 codifican <10kbps; señal real con osciladores → bitrate válido.
+  const audioChain =
+    `sine=f=180:sample_rate=44100:d=${duration}[a1];` +
+    `sine=f=270:sample_rate=44100:d=${duration}[a2];` +
+    `sine=f=360:sample_rate=44100:d=${duration}[a3];` +
+    `[a1][a2][a3]amix=inputs=3,volume=0.04,` +
+    `afade=t=in:d=1.5,afade=t=out:st=${duration - 1.5}:d=1.5,` +
+    `loudnorm=I=-18:TP=-2:LRA=11[aout]`;
+
+  let args: string[];
+
   if (hasLogo) {
-    const logoFilter =
+    const filter =
       `[0:v]${vfBase}[base];` +
       `[1:v]scale=${logoW}:-1,fade=t=in:st=${logoStart}:d=0.5[logo];` +
-      `[base][logo]overlay=${logoX}:${logoY}:enable='gte(t,${logoStart})'[out]`;
+      `[base][logo]overlay=${logoX}:${logoY}:enable='gte(t,${logoStart})'[vout];` +
+      audioChain;
 
     args = [
       '-i', rawPath,
       '-loop', '1', '-i', LOGO,
-      ...audioFlags,
-      '-filter_complex', logoFilter,
-      '-map', '[out]',
-      '-map', '2:a',
+      '-filter_complex', filter,
+      '-map', '[vout]', '-map', '[aout]',
       '-t', String(duration),
       ...encFlags,
       outPath,
     ];
   } else {
+    const filter =
+      `[0:v]${vfBase}[vout];` +
+      audioChain;
+
     args = [
       '-i', rawPath,
-      ...audioFlags,
-      '-vf', vfBase,
-      '-map', '0:v',
-      '-map', '1:a',
+      '-filter_complex', filter,
+      '-map', '[vout]', '-map', '[aout]',
       '-t', String(duration),
       ...encFlags,
       outPath,
