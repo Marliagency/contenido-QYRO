@@ -1,0 +1,38 @@
+{
+  "asset_id": "dashboard",
+  "asset_type": "video_demo",
+  "voiceover_script": {
+    "15s": "Día 14. Racha activa. Progreso real. Esto es lo que se siente cuando los hábitos empiezan a funcionar. QYRO lo hace visible.",
+    "30s": "La semana pasada dormiste menos y tu rendimiento bajó. QYRO lo detectó. Y te propone un ajuste pequeño que puede cambiarlo todo. Así funciona la inteligencia de QYRO — no te juzga, no te presiona. Te entiende. Y te ayuda a mejorar con datos reales sobre tu vida real.",
+    "60s": "El problema con los hábitos no es empezar. Es mantenerse cuando nadie te está mirando. QYRO cambia eso. Cada día que abres la app ves exactamente dónde estás: tus hábitos de hoy, tu racha acumulada, tu progreso semanal en alimentación y entrenamiento. Todo en un vistazo. Limpio. Claro. Tuyo. Y esa barra de progreso que llega al cien por cien al final del día es la mejor sensación. No porque alguien te lo haya dado. Sino porque te lo has ganado tú. Hábito a hábito. Día a día. Así se construye una vida mejor."
+  },
+  "overlay_text": "Tu progreso, visible cada día",
+  "image_copy": {
+    "headline": "Racha activa. Tú lo has hecho.",
+    "subtext": "Visualiza tu progreso diario y mantén la motivación sin esfuerzo."
+  },
+  "platform_copy": {
+    "tiktok": {
+      "hook": "Día 14 sin fallar ni uno",
+      "caption": "Esta pantalla es mi motivación cada mañana. Ver la racha, los hábitos completados, el progreso real. QYRO hace que quieras seguir. Enlace en bio.",
+      "hashtags": ["#QYRO", "#RachaActiva", "#HábitosDiarios", "#Progreso", "#Constancia", "#MotivacionDiaria", "#DesarrolloPersonal", "#HabitTracker", "#VidaSaludable", "#AutoMejora", "#Bienestar", "#MindSet", "#GenZ", "#AppDeHábitos", "#CambioDeVida"],
+      "cta": "Empieza tu racha hoy"
+    },
+    "instagram_reels": {
+      "caption": "Día 14. Racha intacta. Hábitos al 100%.\n\nCuando el progreso es visible, la motivación no se busca — aparece sola. Así se siente usar QYRO cada día.",
+      "hashtags": ["#QYRO", "#HábitosDiarios", "#Constancia", "#Progreso", "#MejorVersión", "#RutinaDaily", "#VidaSaludable", "#HabitTracker", "#AutoMejora", "#Bienestar", "#Productividad", "#DesarrolloPersonal", "#MindSet", "#EstiloDeVida", "#CambioDeVida", "#AppIA", "#RachaActiva", "#Motivacion", "#GenZ", "#Millennials"],
+      "stories_poll": "¿Cuántos días llevas con tu racha activa? / Empezando | +7 días"
+    },
+    "instagram_feed": {
+      "caption": "La motivación no dura para siempre. El progreso visible, sí.\n\nCada mañana abres QYRO y ves exactamente dónde estás. Tu racha, tus hábitos del día, tu avance semanal en alimentación y entrenamiento. Todo en una pantalla.\n\nNo hace falta fuerza de voluntad infinita. Solo hace falta ver que estás avanzando.\n\nEsa barra que llega al 100% al final del día se convierte en tu mejor recompensa.\n\nDescárgalo gratis. Enlace en bio.",
+      "first_comment_hashtags": ["#QYRO", "#HábitosDiarios", "#Constancia", "#Progreso", "#MejorVersión", "#RutinaDaily", "#VidaSaludable", "#DesarrolloPersonal", "#AppDeHábitos", "#Bienestar", "#Productividad", "#AutoMejora", "#MindsetPositivo", "#EstiloDeVida", "#CambioDeVida", "#HabitTracker", "#RachaActiva", "#Motivacion", "#GenZ", "#Millennials", "#AppIA", "#Fitness", "#Alimentación", "#SaludMental", "#MindSet"]
+    },
+    "meta_ads": {
+      "headline_a": "Ver tu progreso lo cambia todo",
+      "headline_b": "14 días. Racha activa. Sigue así.",
+      "primary_text_a": "Cuando ves tu progreso cada día, no quieres parar. QYRO hace visible tu esfuerzo: hábitos, alimentación, entrenamiento.",
+      "primary_text_b": "La constancia no es fuerza de voluntad — es tener la herramienta correcta. QYRO convierte tu esfuerzo diario en motivación real.",
+      "description": "Tu racha empieza hoy."
+    }
+  }
+}

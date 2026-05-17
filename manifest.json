@@ -1,0 +1,617 @@
+{
+  "generated_at": "2026-05-17T18:45:34.627Z",
+  "session_id": "6b904198-7c22-4268-907e-9f67dba539b9",
+  "app": "QYRO",
+  "assets": [
+    {
+      "id": "onboarding_9x16_15s",
+      "type": "video_demo",
+      "files": {
+        "tiktok": "/home/user/contenido-QYRO/output/videos/edited/onboarding_9x16_15s.mp4",
+        "instagram_reels": "/home/user/contenido-QYRO/output/videos/edited/onboarding_9x16_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/onboarding.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "onboarding_9x16_30s",
+      "type": "video_demo",
+      "files": {
+        "tiktok": "/home/user/contenido-QYRO/output/videos/edited/onboarding_9x16_30s.mp4",
+        "instagram_reels": "/home/user/contenido-QYRO/output/videos/edited/onboarding_9x16_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/onboarding.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "onboarding_1x1_15s",
+      "type": "video_demo",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/videos/edited/onboarding_1x1_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/onboarding.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "onboarding_1x1_30s",
+      "type": "video_demo",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/videos/edited/onboarding_1x1_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/onboarding.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "onboarding_16x9_15s",
+      "type": "video_demo",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/videos/edited/onboarding_16x9_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/onboarding.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "onboarding_16x9_30s",
+      "type": "video_demo",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/videos/edited/onboarding_16x9_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/onboarding.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "dashboard_9x16_15s",
+      "type": "video_demo",
+      "files": {
+        "tiktok": "/home/user/contenido-QYRO/output/videos/edited/dashboard_9x16_15s.mp4",
+        "instagram_reels": "/home/user/contenido-QYRO/output/videos/edited/dashboard_9x16_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/dashboard.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "dashboard_9x16_30s",
+      "type": "video_demo",
+      "files": {
+        "tiktok": "/home/user/contenido-QYRO/output/videos/edited/dashboard_9x16_30s.mp4",
+        "instagram_reels": "/home/user/contenido-QYRO/output/videos/edited/dashboard_9x16_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/dashboard.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "dashboard_1x1_15s",
+      "type": "video_demo",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/videos/edited/dashboard_1x1_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/dashboard.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "dashboard_1x1_30s",
+      "type": "video_demo",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/videos/edited/dashboard_1x1_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/dashboard.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "dashboard_16x9_15s",
+      "type": "video_demo",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/videos/edited/dashboard_16x9_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/dashboard.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "dashboard_16x9_30s",
+      "type": "video_demo",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/videos/edited/dashboard_16x9_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/dashboard.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "ai-action_9x16_15s",
+      "type": "video_demo",
+      "files": {
+        "tiktok": "/home/user/contenido-QYRO/output/videos/edited/ai-action_9x16_15s.mp4",
+        "instagram_reels": "/home/user/contenido-QYRO/output/videos/edited/ai-action_9x16_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/ai-action.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "ai-action_9x16_30s",
+      "type": "video_demo",
+      "files": {
+        "tiktok": "/home/user/contenido-QYRO/output/videos/edited/ai-action_9x16_30s.mp4",
+        "instagram_reels": "/home/user/contenido-QYRO/output/videos/edited/ai-action_9x16_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/ai-action.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "ai-action_1x1_15s",
+      "type": "video_demo",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/videos/edited/ai-action_1x1_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/ai-action.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "ai-action_1x1_30s",
+      "type": "video_demo",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/videos/edited/ai-action_1x1_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/ai-action.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "ai-action_16x9_15s",
+      "type": "video_demo",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/videos/edited/ai-action_16x9_15s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/ai-action.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "ai-action_16x9_30s",
+      "type": "video_demo",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/videos/edited/ai-action_16x9_30s.mp4"
+      },
+      "copy_file": "/home/user/contenido-QYRO/output/copy/ai-action.json",
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v1_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/feature_highlight_v1_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v1_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/feature_highlight_v1_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v2_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/feature_highlight_v2_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v2_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/feature_highlight_v2_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v3_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/feature_highlight_v3_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v3_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/feature_highlight_v3_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v4_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/feature_highlight_v4_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v4_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/feature_highlight_v4_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v5_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/feature_highlight_v5_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "feature_highlight_v5_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/feature_highlight_v5_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v1_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/quote_card_v1_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v1_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/quote_card_v1_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v2_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/quote_card_v2_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v2_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/quote_card_v2_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v3_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/quote_card_v3_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v3_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/quote_card_v3_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v4_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/quote_card_v4_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v4_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/quote_card_v4_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v5_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/quote_card_v5_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "quote_card_v5_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/quote_card_v5_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v1_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/social_proof_v1_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v1_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/social_proof_v1_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v2_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/social_proof_v2_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v2_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/social_proof_v2_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v3_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/social_proof_v3_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v3_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/social_proof_v3_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v4_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/social_proof_v4_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v4_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/social_proof_v4_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v5_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/social_proof_v5_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "social_proof_v5_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/social_proof_v5_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v1_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/streak_card_v1_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v1_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/streak_card_v1_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v2_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/streak_card_v2_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v2_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/streak_card_v2_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v3_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/streak_card_v3_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v3_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/streak_card_v3_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v4_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/streak_card_v4_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v4_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/streak_card_v4_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v5_instagram_feed_1080x1080",
+      "type": "image_branding",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/streak_card_v5_instagram_feed_1080x1080.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    },
+    {
+      "id": "streak_card_v5_meta_ads_1200x628",
+      "type": "image_branding",
+      "files": {
+        "meta_ads": "/home/user/contenido-QYRO/output/images/streak_card_v5_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
+    }
+  ],
+  "stats": {
+    "total_assets": 58,
+    "ready": 58,
+    "failed": 0,
+    "lifestyle_prompts": "/home/user/contenido-QYRO/output/prompts/qyro_lifestyle_prompts.md"
+  }
+}

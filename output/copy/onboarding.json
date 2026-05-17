@@ -1,0 +1,38 @@
+{
+  "asset_id": "onboarding",
+  "asset_type": "video_demo",
+  "voiceover_script": {
+    "15s": "Todos empezamos con buenas intenciones. QYRO convierte esas intenciones en hábitos reales, con IA que entiende tu vida. Empieza hoy.",
+    "30s": "¿Cuántas veces has empezado a cambiar y lo has dejado a la semana? QYRO es diferente. No te pide que seas perfecto. Te acompaña desde el primer día, entiende tus rutinas, tu alimentación, tu entrenamiento, y lo convierte en un plan que de verdad funciona. Hoy es el primer día de la mejor versión de ti.",
+    "60s": "Hay un momento en la vida en que decides que quieres más. Más energía, más disciplina, más control sobre lo que comes, cómo te mueves, cómo vives. Ese momento es ahora. QYRO es la única app que une hábitos, alimentación y entrenamiento en un solo lugar, con una inteligencia artificial que aprende de ti cada día. No es otra app de fitness. Es tu compañero de vida. Fácil de empezar. Difícil de dejar. Porque cuando ves los resultados, no quieres parar. Configura tus primeros hábitos en menos de dos minutos. Tu mejor versión empieza aquí."
+  },
+  "overlay_text": "El primer paso hacia tu mejor versión",
+  "image_copy": {
+    "headline": "Empieza a construirte hoy",
+    "subtext": "Una app para tus hábitos, tu comida y tu entrenamiento. Con IA."
+  },
+  "platform_copy": {
+    "tiktok": {
+      "hook": "Esta app cambió mi rutina",
+      "caption": "Llevaba años intentando crear hábitos y siempre fallaba. QYRO lo cambió todo — una sola app para todo lo que importa. Enlace en bio.",
+      "hashtags": ["#QYRO", "#HábitosSaludables", "#CambioDeVida", "#DesarrolloPersonal", "#RutinaDaily", "#AppDeHábitos", "#VidaSaludable", "#AutoMejora", "#Bienestar", "#MindSet", "#GenZ", "#Productividad", "#HabitTracker", "#Rutinas", "#MejorVersión"],
+      "cta": "Descárgalo gratis"
+    },
+    "instagram_reels": {
+      "caption": "El momento en que decides cambiar es el más importante. QYRO está ahí desde el primer segundo — para que esta vez sea diferente. ¿Cuál es el primer hábito que quieres construir?",
+      "hashtags": ["#QYRO", "#HábitosSaludables", "#MejorVersión", "#DesarrolloPersonal", "#Bienestar", "#VidaSaludable", "#AppIA", "#HabitTracker", "#CambioDeVida", "#Rutinas", "#AutoMejora", "#MindSet", "#Productividad", "#EstiloDeVida", "#InteligenciaArtificial", "#AppDeHábitos", "#GenZ", "#Millennials", "#SaludMental", "#MindsetPositivo"],
+      "stories_poll": "¿Con qué fallas más al crear hábitos? / Constancia | Motivación"
+    },
+    "instagram_feed": {
+      "caption": "Todo gran cambio empieza con una decisión.\n\nQYRO nació para ese momento exacto — cuando sabes que quieres mejorar pero no sabes por dónde empezar.\n\nUna sola app que une tus hábitos diarios, tu alimentación y tu entrenamiento. Con una IA que aprende de ti y te guía sin agobiarte.\n\nSimple. Inteligente. Tuyo.\n\nEnlace en bio para descargarlo gratis.",
+      "first_comment_hashtags": ["#QYRO", "#HábitosSaludables", "#MejorVersión", "#DesarrolloPersonal", "#Bienestar", "#VidaSaludable", "#AppDeHábitos", "#InteligenciaArtificial", "#CambioDeVida", "#RutinaDaily", "#SaludMental", "#MindsetPositivo", "#Productividad", "#AutoMejora", "#EstiloDeVida", "#HabitTracker", "#GenZ", "#Millennials", "#AppIA", "#VidaBonita", "#Fitness", "#Alimentación", "#MindSet", "#Constancia", "#Motivacion"]
+    },
+    "meta_ads": {
+      "headline_a": "Tu nueva rutina empieza aquí",
+      "headline_b": "Hábitos reales. IA que te entiende.",
+      "primary_text_a": "¿Cuántas apps has abandonado? QYRO une hábitos, comida y entrenamiento con IA que aprende de ti. Empieza gratis.",
+      "primary_text_b": "Una sola app para construir la vida que quieres. Hábitos, alimentación y entrenamiento con IA. Descárgala hoy.",
+      "description": "Gratis. Sin complicaciones."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "asset_id": "ai-action",
+  "asset_type": "video_demo",
+  "voiceover_script": {
+    "15s": "QYRO analizó tu semana y tiene algo que decirte. No es un recordatorio. Es una sugerencia inteligente, hecha para ti. Esto es la IA que trabaja a tu favor.",
+    "30s": "La semana pasada dormiste menos y tu rendimiento bajó. QYRO lo detectó. Y te propone un ajuste pequeño que puede cambiarlo todo. Así funciona la inteligencia de QYRO — no te juzga, no te presiona. Te entiende. Y te ayuda a mejorar con datos reales sobre tu vida real.",
+    "60s": "Imagina tener a alguien que analiza tu semana entera — tus hábitos, tu alimentación, tu descanso, tu entrenamiento — y te dice exactamente qué pequeño cambio tendría el mayor impacto. No un consejo genérico de internet. Una sugerencia hecha para ti, con tus datos, en este momento de tu vida. Eso es lo que hace la IA de QYRO. Detecta patrones que tú no ves. Conecta puntos que parecen no tener relación. Y te presenta una recomendación clara, accionable, sin abrumar. Porque mejorar no tiene que ser complicado. Solo necesitas la inteligencia correcta en tu bolsillo."
+  },
+  "overlay_text": "Tu IA personal ya tiene un plan",
+  "image_copy": {
+    "headline": "La IA que entiende tu vida",
+    "subtext": "Análisis real, sugerencias personalizadas. No consejos genéricos — los tuyos."
+  },
+  "platform_copy": {
+    "tiktok": {
+      "hook": "La app leyó mi mente",
+      "caption": "QYRO analizó mi semana y me dijo exactamente qué cambiar. No lo esperaba. Pero tenía razón. Esto es IA que de verdad funciona. Enlace en bio.",
+      "hashtags": ["#QYRO", "#InteligenciaArtificial", "#AppIA", "#HábitosSaludables", "#TechParaTi", "#DesarrolloPersonal", "#BienestarDigital", "#HabitTracker", "#VidaSaludable", "#AutoMejora", "#Bienestar", "#MindSet", "#GenZ", "#AppDeHábitos", "#CambioDeVida"],
+      "cta": "Pruébalo gratis"
+    },
+    "instagram_reels": {
+      "caption": "No es magia. Es IA.\n\nQYRO analizó mis hábitos, mi sueño y mi alimentación esta semana — y me propuso un cambio que no se me habría ocurrido. Llevaba meses sin verlo.\n\n¿Has sentido que tu app te entiende de verdad?",
+      "hashtags": ["#QYRO", "#InteligenciaArtificial", "#AppIA", "#HábitosSaludables", "#PersonalizaciónReal", "#MejorVersión", "#TechBienestar", "#HabitTracker", "#VidaSaludable", "#AutoMejora", "#Bienestar", "#DesarrolloPersonal", "#MindSet", "#EstiloDeVida", "#CambioDeVida", "#AppDeHábitos", "#GenZ", "#Millennials", "#IAPersonal", "#Productividad"],
+      "stories_poll": "¿Confiarías en una IA para mejorar tus hábitos? / Ya lo hago | Todavía no"
+    },
+    "instagram_feed": {
+      "caption": "Las mejores decisiones no vienen de la fuerza de voluntad. Vienen de tener la información correcta en el momento correcto.\n\nQYRO analiza tu vida — hábitos, alimentación, entrenamiento, descanso — y con esa visión completa, su IA identifica exactamente qué pequeño cambio tendría el mayor impacto en tu progreso.\n\nNo un consejo genérico. El tuyo.\n\nEso es lo que diferencia a QYRO de cualquier otra app: una inteligencia que aprende de ti y trabaja para ti, día a día.\n\nDescúbrelo. Enlace en bio.",
+      "first_comment_hashtags": ["#QYRO", "#InteligenciaArtificial", "#AppIA", "#HábitosSaludables", "#MejorVersión", "#DesarrolloPersonal", "#Bienestar", "#TechBienestar", "#PersonalizaciónReal", "#VidaSaludable", "#AutoMejora", "#Productividad", "#AppDeHábitos", "#IAPersonal", "#EstiloDeVida", "#HabitTracker", "#GenZ", "#Millennials", "#CambioDeVida", "#SaludMental", "#Fitness", "#Alimentación", "#MindSet", "#Constancia", "#MindsetPositivo"]
+    },
+    "meta_ads": {
+      "headline_a": "La IA que analiza tu vida real",
+      "headline_b": "Sugerencias hechas solo para ti",
+      "primary_text_a": "QYRO no da consejos genéricos. Analiza tus hábitos, sueño y alimentación, y te dice qué cambiar. Pruébalo gratis.",
+      "primary_text_b": "¿Y si una IA viera lo que tú no ves en tus hábitos? QYRO lo hace. Análisis real, sugerencias personales. Empieza gratis.",
+      "description": "IA que trabaja para ti."
+    }
+  }
+}

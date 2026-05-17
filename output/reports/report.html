@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QYRO — Production Report</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;background:#F5F5F7;color:#1E1E1E;padding:40px 20px;min-height:100vh}
+  .container{max-width:960px;margin:0 auto}
+  .header{text-align:center;margin-bottom:48px}
+  .logo{font-family:'Inter Tight',sans-serif;font-size:36px;font-weight:800;letter-spacing:-0.03em;
+    background:linear-gradient(135deg,#29A8E0,#4B6FD4,#7B4FBF);-webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px}
+  .subtitle{color:#6b7280;font-size:14px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:40px}
+  .stat-card{background:white;border-radius:16px;padding:24px;text-align:center;
+    box-shadow:0 1px 3px rgba(0,0,0,0.08)}
+  .stat-num{font-family:'Inter Tight',sans-serif;font-size:40px;font-weight:800;
+    letter-spacing:-0.03em;background:linear-gradient(135deg,#29A8E0,#7B4FBF);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .stat-label{font-size:13px;color:#6b7280;margin-top:4px;font-weight:500}
+  .section{background:white;border-radius:16px;margin-bottom:24px;overflow:hidden;
+    box-shadow:0 1px 3px rgba(0,0,0,0.08)}
+  .section-header{padding:20px 24px;border-bottom:1px solid #f3f4f6;display:flex;
+    align-items:center;gap:12px}
+  .section-title{font-family:'Inter Tight',sans-serif;font-size:18px;font-weight:700}
+  table{width:100%;border-collapse:collapse}
+  th{text-align:left;padding:12px 16px;font-size:12px;font-weight:600;color:#6b7280;
+    text-transform:uppercase;letter-spacing:0.05em;border-bottom:2px solid #f3f4f6}
+  .meta{margin-top:32px;text-align:center;font-size:13px;color:#9ca3af}
+  .prompts-link{display:inline-block;margin-top:16px;padding:12px 24px;
+    background:linear-gradient(135deg,#29A8E0,#7B4FBF);color:white;
+    border-radius:12px;text-decoration:none;font-weight:600;font-family:'Inter Tight',sans-serif}
+  .empty{padding:40px;text-align:center;color:#9ca3af;font-size:14px}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="logo">QYRO</div>
+    <div class="subtitle">Production Report · Session 6b904198... · 17/5/2026, 18:45:34</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-num">58</div>
+      <div class="stat-label">Assets totales</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num" style="background:linear-gradient(135deg,#22c55e,#16a34a);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">58</div>
+      <div class="stat-label">Listos</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num" style="background:linear-gradient(135deg,#ef4444,#dc2626);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">0</div>
+      <div class="stat-label">Fallaron</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">58</div>
+      <div class="stat-label">Total generados</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span style="font-size:20px">🎬</span>
+      <div class="section-title">Videos Demo (18)</div>
+    </div>
+    
+    <table>
+      <thead><tr>
+        <th>Asset</th><th>Plataformas</th><th>Validación</th><th>Estado</th>
+      </tr></thead>
+      <tbody>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">onboarding_9x16_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#010101;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">tiktok</span><span style="background:#e1306c;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram reels</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">onboarding_9x16_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#010101;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">tiktok</span><span style="background:#e1306c;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram reels</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">onboarding_1x1_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">onboarding_1x1_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">onboarding_16x9_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">onboarding_16x9_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">dashboard_9x16_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#010101;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">tiktok</span><span style="background:#e1306c;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram reels</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">dashboard_9x16_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#010101;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">tiktok</span><span style="background:#e1306c;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram reels</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">dashboard_1x1_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">dashboard_1x1_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">dashboard_16x9_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">dashboard_16x9_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">ai-action_9x16_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#010101;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">tiktok</span><span style="background:#e1306c;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram reels</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">ai-action_9x16_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#010101;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">tiktok</span><span style="background:#e1306c;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram reels</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">ai-action_1x1_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">ai-action_1x1_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">ai-action_16x9_15s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">ai-action_16x9_30s</div>
+        <div style="font-size:12px;color:#6b7280">video_demo</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr></tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span style="font-size:20px">🎨</span>
+      <div class="section-title">Branding (40)</div>
+    </div>
+    
+    <table>
+      <thead><tr>
+        <th>Asset</th><th>Plataformas</th><th>Validación</th><th>Estado</th>
+      </tr></thead>
+      <tbody>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v1_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v1_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v2_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v2_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v3_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v3_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v4_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v4_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v5_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">feature_highlight_v5_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v1_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v1_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v2_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v2_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v3_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v3_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v4_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v4_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v5_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">quote_card_v5_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v1_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v1_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v2_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v2_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v3_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v3_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v4_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v4_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v5_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">social_proof_v5_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v1_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v1_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v2_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v2_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v3_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v3_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v4_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v4_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v5_instagram_feed_1080x1080</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#833ab4;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">instagram feed</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr>
+    <tr style="border-bottom:1px solid #e5e7eb">
+      <td style="padding:12px 16px">
+        <div style="font-weight:600;color:#1E1E1E">streak_card_v5_meta_ads_1200x628</div>
+        <div style="font-size:12px;color:#6b7280">image_branding</div>
+      </td>
+      <td style="padding:12px 16px"><span style="background:#1877f2;color:white;padding:2px 8px;border-radius:8px;font-size:11px;margin-right:4px">meta ads</span></td>
+      <td style="padding:12px 16px"><span style="background:#22c55e;color:white;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">passed</span></td>
+      <td style="padding:12px 16px">✅ Listo</td>
+    </tr></tbody>
+    </table>
+  </div>
+
+  
+  <div class="section">
+    <div class="section-header">
+      <span style="font-size:20px">✨</span>
+      <div class="section-title">Prompts de Lifestyle</div>
+    </div>
+    <div style="padding:24px;text-align:center">
+      <p style="color:#6b7280;margin-bottom:16px">10 prompts listos para Kling 3.0 / Runway Gen-3</p>
+      <a class="prompts-link" href="output/prompts/qyro_lifestyle_prompts.md">Ver prompts →</a>
+    </div>
+  </div>
+
+  <div class="meta">
+    Generado por QYRO Content Production System · 2026-05-17T18:45:34.627Z
+  </div>
+</div>
+</body>
+</html>
