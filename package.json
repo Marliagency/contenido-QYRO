@@ -1,0 +1,40 @@
+{
+  "name": "contenido-qyro",
+  "version": "1.0.0",
+  "description": "QYRO Content Production System — automated social media content pipeline",
+  "main": "index.js",
+  "scripts": {
+    "produce":      "tsx src/produce.ts",
+    "copy":         "tsx -e \"import('./src/copy/index').then(m => m.generateAllCopy())\"",
+    "prompts":      "tsx -e \"import('./src/prompts/index').then(m => m.generateLifestylePrompts())\"",
+    "branding":     "tsx -e \"import('./src/branding/index').then(m => m.generateBrandingImages())\"",
+    "record":       "tsx -e \"import('./src/recorder/index').then(m => m.recordFlows())\"",
+    "validate":     "tsx -e \"import('./src/validate/index').then(m => m.validateAll([], []))\"",
+    "setup":        "npx playwright install chromium && echo 'Setup complete'",
+    "typecheck":    "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:41073/git/Marliagency/contenido-QYRO"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.22.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.96.0",
+    "@elevenlabs/elevenlabs-js": "^2.47.0",
+    "axios": "^1.16.1",
+    "form-data": "^4.0.5",
+    "openai": "^6.38.0",
+    "playwright": "^1.60.0",
+    "sharp": "^0.34.5",
+    "uuid": "^14.0.0",
+    "zod": "^4.4.3"
+  }
+}

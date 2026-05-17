@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+output/videos/raw/*.mp4
+output/videos/raw/*.webm
+output/videos/edited/
+output/videos/final/
+output/audio/
+output/images/*.png
+output/reports/run.log
+*.DS_Store
