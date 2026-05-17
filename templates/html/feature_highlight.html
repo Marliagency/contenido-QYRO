@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!--
+  QYRO — Feature Highlight Template
+  Dimensiones de renderizado: 2160×2160px (escala 2×)
+  Usar con Playwright en viewport 2160×2160, luego sharp resize para cada plataforma
+  Edita las variables CSS :root para cambiar colores/tipografía
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:           #0A0A0F;
+  --text:         #F5F5F7;
+  --text-muted:   rgba(245,245,247,0.65);
+  --grad-start:   #29A8E0;
+  --grad-mid:     #4B6FD4;
+  --grad-end:     #7B4FBF;
+  --accent-line:  4px;
+  --headline:     "Tu mejor hábito empieza hoy";
+  --subtext:      "QYRO entiende tu vida y te ayuda a construir la mejor versión de ti mismo.";
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 2160px;
+  height: 2160px;
+  background: var(--bg);
+  font-family: 'Inter Tight', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 140px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ambient glow */
+body::before {
+  content: '';
+  position: absolute;
+  width: 1200px;
+  height: 1200px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(75,111,212,0.12) 0%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.eyebrow {
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--grad-start);
+  margin-bottom: 40px;
+  font-family: 'Inter', sans-serif;
+}
+
+.headline {
+  font-size: 130px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  background: linear-gradient(135deg, var(--grad-start), var(--grad-mid), var(--grad-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.divider {
+  width: 120px;
+  height: 5px;
+  background: linear-gradient(135deg, var(--grad-start), var(--grad-end));
+  border-radius: 3px;
+  margin-bottom: 56px;
+}
+
+.subtext {
+  font-size: 56px;
+  font-weight: 400;
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.55;
+  max-width: 1600px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Logo */
+.logo {
+  position: absolute;
+  bottom: 90px;
+  right: 90px;
+  font-family: 'Inter Tight', sans-serif;
+  font-size: 58px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, var(--grad-start), var(--grad-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Corner decoration */
+.corner-tl {
+  position: absolute;
+  top: 60px;
+  left: 60px;
+  width: 80px;
+  height: 80px;
+  border-top: 3px solid var(--grad-start);
+  border-left: 3px solid var(--grad-start);
+  opacity: 0.4;
+  border-radius: 4px 0 0 0;
+}
+.corner-br {
+  position: absolute;
+  bottom: 60px;
+  left: 60px;
+  width: 80px;
+  height: 80px;
+  border-bottom: 3px solid var(--grad-end);
+  border-left: 3px solid var(--grad-end);
+  opacity: 0.4;
+  border-radius: 0 0 0 4px;
+}
+</style>
+</head>
+<body>
+  <div class="corner-tl"></div>
+  <div class="corner-br"></div>
+
+  <div class="eyebrow">QYRO · Habit Tracker</div>
+  <div class="headline">Tu mejor hábito<br>empieza hoy</div>
+  <div class="divider"></div>
+  <div class="subtext">
+    QYRO entiende tu vida y te ayuda a construir<br>
+    la mejor versión de ti mismo, hábito a hábito.
+  </div>
+
+  <div class="logo">QYRO</div>
+</body>
+</html>

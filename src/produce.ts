@@ -72,13 +72,25 @@ function updateProgress(content: string): void {
 
 // ─── Pipeline ─────────────────────────────────────────────────────────────────
 
+function parseFlags(): { skipRecord: boolean; skipAudio: boolean; skipEdit: boolean; only?: string } {
+  const args = process.argv.slice(2);
+  return {
+    skipRecord: args.includes('--skip-record'),
+    skipAudio:  args.includes('--skip-audio'),
+    skipEdit:   args.includes('--skip-edit'),
+    only:       args.find(a => a.startsWith('--only='))?.split('=')[1],
+  };
+}
+
 export async function runPipeline(): Promise<void> {
   const sessionId = uuidv4();
   const startTime = Date.now();
+  const flags     = parseFlags();
 
   log.info('═══════════════════════════════════════════════════');
   log.info('  QYRO Content Production Pipeline');
   log.info(`  Session: ${sessionId}`);
+  if (flags.only) log.info(`  Mode: only=${flags.only}`);
   log.info('═══════════════════════════════════════════════════');
 
   loadEnv();
@@ -290,8 +302,8 @@ export async function runPipeline(): Promise<void> {
     log.warn('Skipping validation — ffmpeg not available');
   }
 
-  // ── Step 9: Manifest ─────────────────────────────────────────────────────
-  log.info('\n[9/9] Writing manifest...');
+  // ── Step 9: Manifest + Report ────────────────────────────────────────────
+  log.info('\n[9/9] Writing manifest and report...');
 
   manifest.stats.total_assets = manifest.assets.length;
   manifest.stats.ready        = manifest.assets.filter(a => a.ready_to_publish).length;
@@ -301,6 +313,14 @@ export async function runPipeline(): Promise<void> {
     path.join(process.cwd(), 'manifest.json'),
     JSON.stringify(manifest, null, 2)
   );
+
+  try {
+    const { generateReport } = await import('./report');
+    const reportPath = generateReport();
+    log.success(`HTML report → ${reportPath}`);
+  } catch (err) {
+    log.warn(`Report generation skipped: ${err instanceof Error ? err.message : String(err)}`);
+  }
 
   // ── Summary ──────────────────────────────────────────────────────────────
   const elapsed = ((Date.now() - startTime) / 1000).toFixed(0);

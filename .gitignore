@@ -1,11 +1,21 @@
 node_modules/
 dist/
 .env
+
+# Generated output — preserve folder structure via .gitkeep
 output/videos/raw/*.mp4
 output/videos/raw/*.webm
-output/videos/edited/
-output/videos/final/
-output/audio/
+output/videos/raw/*.png
+output/videos/edited/*.mp4
+output/videos/final/*.mp4
+output/audio/voiceover/*.mp3
+output/audio/music/*.mp3
 output/images/*.png
 output/reports/run.log
+output/reports/validation_*.json
+
+# Keep .gitkeep files so empty dirs are tracked
+!**/.gitkeep
+
 *.DS_Store
+Thumbs.db

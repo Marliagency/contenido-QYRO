@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!--
+  QYRO — Quote Card Template
+  Para citas motivacionales. Fondo oscuro con glow radial sutil.
+  Edita la cita en .quote-text y la atribución en .attribution.
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:           #0A0A0F;
+  --text:         #F5F5F7;
+  --text-muted:   rgba(245,245,247,0.45);
+  --grad-start:   #29A8E0;
+  --grad-mid:     #4B6FD4;
+  --grad-end:     #7B4FBF;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 2160px;
+  height: 2160px;
+  background: var(--bg);
+  background-image:
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(75,111,212,0.10) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 40% at 80% 80%, rgba(123,79,191,0.07) 0%, transparent 60%);
+  font-family: 'Inter Tight', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 160px 140px;
+  position: relative;
+}
+
+.quote-mark {
+  font-size: 280px;
+  font-weight: 800;
+  line-height: 0.6;
+  align-self: flex-start;
+  background: linear-gradient(135deg, var(--grad-start), var(--grad-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 48px;
+  margin-left: -20px;
+  opacity: 0.8;
+}
+
+.quote-text {
+  font-size: 98px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.divider {
+  width: 160px;
+  height: 5px;
+  background: linear-gradient(135deg, var(--grad-start), var(--grad-end));
+  border-radius: 3px;
+  margin-bottom: 56px;
+}
+
+.attribution {
+  font-size: 48px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  text-align: center;
+}
+
+.logo {
+  position: absolute;
+  bottom: 90px;
+  right: 90px;
+  font-family: 'Inter Tight', sans-serif;
+  font-size: 58px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, var(--grad-start), var(--grad-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Decorative dots */
+.dots {
+  position: absolute;
+  top: 100px;
+  right: 100px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  opacity: 0.15;
+}
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--grad-start);
+}
+</style>
+</head>
+<body>
+  <div class="dots">
+    <!-- 5×4 dot grid decoration -->
+    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+  </div>
+
+  <div class="quote-mark">"</div>
+  <div class="quote-text">
+    No eres lo que haces un día.<br>
+    Eres lo que haces cada día.
+  </div>
+  <div class="divider"></div>
+  <div class="attribution">— James Clear, Atomic Habits</div>
+
+  <div class="logo">QYRO</div>
+</body>
+</html>
