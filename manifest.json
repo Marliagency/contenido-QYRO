@@ -606,11 +606,25 @@
       "validation_status": "passed",
       "validation_errors": [],
       "ready_to_publish": true
+    },
+    {
+      "id": "higgsfield_lifestyle_morning_habits_instagram_feed",
+      "type": "image_higgsfield",
+      "prompt_id": "lifestyle_morning_habits",
+      "generator": "higgsfield_ai",
+      "files": {
+        "instagram_feed": "/home/user/contenido-QYRO/output/images/higgsfield_lifestyle_morning_habits_instagram_feed_1080x1080.png",
+        "instagram_stories": "/home/user/contenido-QYRO/output/images/higgsfield_lifestyle_morning_habits_instagram_stories_1080x1920.png",
+        "meta_ads": "/home/user/contenido-QYRO/output/images/higgsfield_lifestyle_morning_habits_meta_ads_1200x628.png"
+      },
+      "validation_status": "passed",
+      "validation_errors": [],
+      "ready_to_publish": true
     }
   ],
   "stats": {
-    "total_assets": 58,
-    "ready": 58,
+    "total_assets": 59,
+    "ready": 59,
     "failed": 0,
     "lifestyle_prompts": "/home/user/contenido-QYRO/output/prompts/qyro_lifestyle_prompts.md"
   }

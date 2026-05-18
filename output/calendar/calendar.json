@@ -2,7 +2,7 @@
   "generated_at": "2026-05-18T02:27:19.438Z",
   "brand": "QYRO",
   "start_date": "2026-05-18",
-  "end_date": "2026-06-13",
+  "end_date": "2026-06-14",
   "posts": [
     {
       "id": "post_001",
@@ -912,16 +912,55 @@
       "duration_seconds": 66,
       "format": "16x9",
       "notes": "Showcase completo para Facebook"
+    },
+    {
+      "id": "post_038",
+      "date": "2026-06-14",
+      "time": "10:00",
+      "platform": "instagram_feed",
+      "type": "image",
+      "media_path": "/home/user/contenido-QYRO/output/images/higgsfield_lifestyle_morning_habits_instagram_feed_1080x1080.png",
+      "caption": "La imagen que tu día necesita ver.\n\nCada mañana es una nueva oportunidad para elegir quién quieres ser. QYRO está ahí desde el primer segundo. 💙\n\n¿Cuál es tu hábito #1 de esta semana?",
+      "hashtags": [
+        "#QYRO",
+        "#HiggsfieldAI",
+        "#LifestylePhotography",
+        "#HábitosSaludables",
+        "#MejorVersión",
+        "#IACreativa",
+        "#ContentAI",
+        "#DesarrolloPersonal"
+      ],
+      "hook": "La imagen que tu día necesita ver.",
+      "cta": "Descarga QYRO gratis",
+      "flow": "higgsfield_lifestyle_morning_habits",
+      "status": "scheduled"
+    },
+    {
+      "id": "post_039",
+      "date": "2026-06-14",
+      "time": "12:00",
+      "platform": "facebook",
+      "type": "image",
+      "media_path": "/home/user/contenido-QYRO/output/images/higgsfield_lifestyle_morning_habits_meta_ads_1200x628.png",
+      "caption": "Construye tus mejores hábitos con QYRO — la app de bienestar con IA que se adapta a tu vida real.\n\n✨ Imagen generada con Higgsfield AI\n\n#QYRO #HábitosSaludables #InteligenciaArtificial",
+      "hashtags": [
+        "#QYRO",
+        "#HábitosSaludables",
+        "#InteligenciaArtificial"
+      ],
+      "flow": "higgsfield_lifestyle_morning_habits",
+      "status": "scheduled"
     }
   ],
   "stats": {
-    "total": 36,
+    "total": 38,
     "by_platform": {
       "tiktok": 9,
       "instagram_reels": 7,
       "instagram_stories": 5,
-      "instagram_feed": 8,
-      "facebook": 7
+      "instagram_feed": 9,
+      "facebook": 8
     },
     "by_week": {
       "Semana 0": 3,
