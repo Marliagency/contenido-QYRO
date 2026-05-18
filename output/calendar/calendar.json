@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-05-18T02:27:19.438Z",
   "brand": "QYRO",
-  "start_date": "2026-05-19",
+  "start_date": "2026-05-18",
   "end_date": "2026-06-13",
   "posts": [
     {
@@ -860,6 +860,58 @@
       ],
       "flow": "mix",
       "status": "scheduled"
+    },
+    {
+      "id": "post_036",
+      "date": "2026-05-18",
+      "time": "18:00",
+      "platform": "youtube",
+      "type": "video",
+      "media_path": "/home/user/contenido-QYRO/output/videos/showcase/qyro_showcase_60s.mp4",
+      "caption": "QYRO — Gestiona tu restaurante con IA 🍽️\n\nDe la configuración inicial a las métricas en tiempo real y decisiones con IA. Así transforma QYRO la gestión de tu restaurante en menos de 60 segundos.\n\n✅ Onboarding en minutos\n✅ Analytics en tiempo real\n✅ IA que recomienda y actúa\n\nEmpieza gratis en qyro.app",
+      "hashtags": [
+        "#QYRO",
+        "#GestiónDeRestaurante",
+        "#InteligenciaArtificial",
+        "#TechRestaurant",
+        "#FoodTech",
+        "#RestauranteIA",
+        "#AnalyticsFoodService",
+        "#StartupEspaña",
+        "#HorecaDigital",
+        "#DigitalizaciónRestaurante"
+      ],
+      "hook": "¿Cuánto pierdes al día sin datos en tiempo real?",
+      "cta": "Empieza gratis en qyro.app",
+      "flow": "showcase",
+      "status": "scheduled",
+      "duration_seconds": 66,
+      "format": "16x9",
+      "notes": "Showcase completo: Intro + Onboarding + Analytics + IA + CTA"
+    },
+    {
+      "id": "post_037",
+      "date": "2026-05-18",
+      "time": "19:00",
+      "platform": "facebook",
+      "type": "video",
+      "media_path": "/home/user/contenido-QYRO/output/videos/showcase/qyro_showcase_60s.mp4",
+      "caption": "¿Todavía gestionas tu restaurante a mano? 👀\n\nMira cómo QYRO lo cambia todo — desde el primer día hasta las decisiones diarias con IA. Configura, analiza y actúa. Todo en una sola app.\n\nPruébalo gratis 👉 qyro.app",
+      "hashtags": [
+        "#QYRO",
+        "#Restaurante",
+        "#IA",
+        "#FoodTech",
+        "#Hostelería",
+        "#GestiónRestaurante"
+      ],
+      "hook": "¿Todavía gestionas tu restaurante a mano?",
+      "cta": "Pruébalo gratis en qyro.app",
+      "flow": "showcase",
+      "status": "scheduled",
+      "duration_seconds": 66,
+      "format": "16x9",
+      "notes": "Showcase completo para Facebook"
     }
   ],
   "stats": {
@@ -877,6 +929,7 @@
       "Semana 2": 9,
       "Semana 3": 7,
       "Semana 4": 7
-    }
+    },
+    "total_posts": 38
   }
 }

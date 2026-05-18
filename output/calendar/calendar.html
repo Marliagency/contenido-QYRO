@@ -104,7 +104,7 @@ video.post-thumb{cursor:pointer}
 
 <header>
   <h1>QYRO — Control de Calidad</h1>
-  <p>2026-05-19 → 2026-06-13 &nbsp;·&nbsp; 36 publicaciones · 4 semanas</p>
+  <p>2026-05-18 → 2026-06-13 &nbsp;·&nbsp; 38 publicaciones · 4 semanas + showcase</p>
 </header>
 
 <div class="filter-bar">
@@ -114,6 +114,7 @@ video.post-thumb{cursor:pointer}
   <button class="filter-btn" onclick="filterBy('instagram_reels')">IG Reels</button>
   <button class="filter-btn" onclick="filterBy('instagram_stories')">Stories</button>
   <button class="filter-btn" onclick="filterBy('facebook')">Facebook</button>
+  <button class="filter-btn" onclick="filterBy('youtube')">YouTube</button>
   <button class="filter-btn" onclick="filterBy('video')">📹 Videos</button>
   <button class="filter-btn" onclick="filterBy('image')">🖼 Imágenes</button>
   <button class="filter-btn" onclick="filterBy('pending')">⏰ Pendientes</button>
@@ -122,7 +123,7 @@ video.post-thumb{cursor:pointer}
 </div>
 
 <div class="stats-bar">
-  <div class="total-chip">📅 36 posts totales</div>
+  <div class="total-chip">📅 38 posts totales</div>
   <div class="stat-chip" style="border-color:#010101">
       <span style="color:#010101">TikTok</span><strong>9</strong>
     </div><div class="stat-chip" style="border-color:#E1306C">
@@ -130,7 +131,9 @@ video.post-thumb{cursor:pointer}
     </div><div class="stat-chip" style="border-color:#833AB4">
       <span style="color:#833AB4">IG Reels</span><strong>7</strong>
     </div><div class="stat-chip" style="border-color:#1877F2">
-      <span style="color:#1877F2">Facebook</span><strong>7</strong>
+      <span style="color:#1877F2">Facebook</span><strong>9</strong>
+    </div><div class="stat-chip" style="border-color:#FF0000">
+      <span style="color:#FF0000">YouTube</span><strong>2</strong>
     </div><div class="stat-chip" style="border-color:#F77737">
       <span style="color:#F77737">Stories</span><strong>5</strong>
     </div>
@@ -139,10 +142,61 @@ video.post-thumb{cursor:pointer}
   <span>QC: </span>
   <span class="approved">👍 0 aprobados</span>
   <span class="rejected">👎 0 rechazados</span>
-  <span class="pending">⏰ 36 pendientes</span>
+  <span class="pending">⏰ 38 pendientes</span>
 </div>
 
 <main>
+
+    <section class="week-section" id="showcase-section" style="border:2px solid #7B4FBF;border-radius:16px;padding:20px;background:linear-gradient(135deg,rgba(45,27,105,0.3),rgba(0,212,255,0.05))">
+      <h2 class="week-title" style="color:#00D4FF">🎬 Showcase — Video Lanzamiento
+        <span class="week-badge" style="border-color:#7B4FBF;color:#00D4FF">2 posts · 18 mayo 2026</span>
+      </h2>
+      <div class="week-grid">
+      <div class="day-block" style="border-color:#7B4FBF">
+        <div class="day-header" style="color:#00D4FF">lunes, 18 de mayo <span class="day-count">2 posts</span></div>
+        <div class="day-posts">
+
+  <div class="post-card" id="card-36" data-status="scheduled" style="--accent:#FF0000">
+    <div class="thumb-wrap">
+      <video class="post-thumb" src="file:///home/user/contenido-QYRO/output/videos/showcase/qyro_showcase_60s.mp4" muted preload="metadata" onclick="openModal(36)"></video>
+      <span class="platform-badge" style="background:#FF0000">YouTube</span>
+      <span class="status-badge">⏰</span>
+    </div>
+    <div class="post-meta">
+      <span>18:00 · video · 66s · 16:9</span>
+      <span class="post-flow">showcase</span>
+    </div>
+    <div class="post-caption-preview">QYRO — Gestiona tu restaurante con IA 🍽️</div>
+    <div class="post-tags">#QYRO #GestiónDeRestaurante #InteligenciaArtificial #FoodTech</div>
+    <div class="qc-buttons">
+      <button class="btn-approve" onclick="qcAction(36,'approved')">👍 Aprobar</button>
+      <button class="btn-reject" onclick="qcAction(36,'rejected')">👎 Rechazar</button>
+    </div>
+  </div>
+
+  <div class="post-card" id="card-37" data-status="scheduled" style="--accent:#1877F2">
+    <div class="thumb-wrap">
+      <video class="post-thumb" src="file:///home/user/contenido-QYRO/output/videos/showcase/qyro_showcase_60s.mp4" muted preload="metadata" onclick="openModal(37)"></video>
+      <span class="platform-badge" style="background:#1877F2">Facebook</span>
+      <span class="status-badge">⏰</span>
+    </div>
+    <div class="post-meta">
+      <span>19:00 · video · 66s · 16:9</span>
+      <span class="post-flow">showcase</span>
+    </div>
+    <div class="post-caption-preview">¿Todavía gestionas tu restaurante a mano? 👀</div>
+    <div class="post-tags">#QYRO #Restaurante #IA #FoodTech #Hostelería</div>
+    <div class="qc-buttons">
+      <button class="btn-approve" onclick="qcAction(37,'approved')">👍 Aprobar</button>
+      <button class="btn-reject" onclick="qcAction(37,'rejected')">👎 Rechazar</button>
+    </div>
+  </div>
+
+        </div>
+      </div>
+      </div>
+    </section>
+
     <section class="week-section">
       <h2 class="week-title">Semana 1
         <span class="week-badge">10 posts</span>
