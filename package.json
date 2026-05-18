@@ -19,6 +19,9 @@
     "videos:ai": "tsx src/editor/run-ai-videos.ts",
     "videos:ai:flow": "tsx src/editor/run-ai-videos.ts --flow",
     "videos:fix-audio": "tsx src/editor/run-edit.ts",
+    "calendar": "tsx src/calendar/run-calendar.ts",
+    "scheduler": "tsx src/publish/scheduler.ts",
+    "publish:now": "tsx src/publish/publish-now.ts",
     "setup": "npx playwright install chromium && echo 'Setup complete'",
     "typecheck": "tsc --noEmit"
   },
