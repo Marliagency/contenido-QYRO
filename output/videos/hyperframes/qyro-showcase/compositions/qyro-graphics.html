@@ -1,0 +1,455 @@
+<template id="qyro-graphics-template">
+  <div
+    data-composition-id="qyro-graphics"
+    data-width="1920"
+    data-height="1080"
+    data-duration="20"
+  >
+
+    <!-- ═══════════════════════════════════════════
+         SCENE 1 · QYRO INTRO  (0 – 4s)
+    ═══════════════════════════════════════════ -->
+    <div id="scene-1" class="scene" style="background:#0d0520;">
+
+      <div id="s1-glow" style="
+        position:absolute; width:800px; height:800px;
+        border-radius:50%;
+        background:radial-gradient(circle, rgba(0,212,255,0.18) 0%, transparent 70%);
+        top:140px; left:560px;
+      "></div>
+
+      <svg id="s1-grid" style="position:absolute;width:100%;height:100%;opacity:0;" viewBox="0 0 1920 1080">
+        <line x1="0" y1="540" x2="1920" y2="540" stroke="#2D1B69" stroke-width="1"/>
+        <line x1="960" y1="0" x2="960" y2="1080" stroke="#2D1B69" stroke-width="1"/>
+        <circle cx="960" cy="540" r="300" fill="none" stroke="#2D1B69" stroke-width="1"/>
+        <circle cx="960" cy="540" r="450" fill="none" stroke="#1a0f40" stroke-width="1"/>
+      </svg>
+
+      <div id="s1-logo" style="
+        position:absolute; top:240px; left:0; right:0;
+        text-align:center;
+      ">
+        <div style="font-size:200px;font-weight:900;letter-spacing:-0.04em;color:#fff;line-height:1;">QYRO</div>
+        <div id="s1-rule" style="width:0;height:3px;background:linear-gradient(90deg,transparent,#00D4FF,transparent);margin:16px auto;"></div>
+        <div id="s1-tagline" style="font-size:36px;color:#00D4FF;letter-spacing:0.12em;text-transform:uppercase;opacity:0;">
+          Gestiona tu restaurante con IA
+        </div>
+      </div>
+
+      <div id="s1-dot-tl" style="position:absolute;top:60px;left:60px;width:12px;height:12px;border-radius:50%;background:#00D4FF;opacity:0;"></div>
+      <div id="s1-dot-tr" style="position:absolute;top:60px;right:60px;width:12px;height:12px;border-radius:50%;background:#00D4FF;opacity:0;"></div>
+      <div id="s1-dot-bl" style="position:absolute;bottom:60px;left:60px;width:12px;height:12px;border-radius:50%;background:#00D4FF;opacity:0;"></div>
+      <div id="s1-dot-br" style="position:absolute;bottom:60px;right:60px;width:12px;height:12px;border-radius:50%;background:#00D4FF;opacity:0;"></div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         SCENE 2 · ONBOARDING  (4 – 8s)
+    ═══════════════════════════════════════════ -->
+    <div id="scene-2" class="scene" style="background:#0a0a0f;">
+
+      <div id="s2-label" style="
+        position:absolute; left:160px; top:200px; width:520px;
+      ">
+        <div style="font-size:18px;color:#00D4FF;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:16px;">Paso 1</div>
+        <div style="font-size:72px;font-weight:900;color:#fff;line-height:1.1;">Configura tu restaurante</div>
+        <div style="font-size:24px;color:#aaa;margin-top:20px;line-height:1.5;">En menos de 3 minutos y sin conocimientos técnicos.</div>
+        <div id="s2-steps" style="margin-top:40px;display:flex;flex-direction:column;gap:14px;opacity:0;">
+          <div class="step-item"><div class="step-dot done"></div><span>Nombre del restaurante</span></div>
+          <div class="step-item"><div class="step-dot done"></div><span>Tipo de cocina</span></div>
+          <div class="step-item"><div class="step-dot active"></div><span>Horarios y capacidad</span></div>
+          <div class="step-item"><div class="step-dot"></div><span>Menú y precios</span></div>
+        </div>
+      </div>
+
+      <div id="s2-phone" style="position:absolute; right:180px; top:170px;">
+        <div class="phone-shell">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div style="padding:20px 20px 12px;border-bottom:1px solid #1e1e2e;">
+              <div style="font-size:11px;color:#00D4FF;letter-spacing:0.1em;text-transform:uppercase;">QYRO Setup</div>
+              <div style="font-size:18px;font-weight:700;color:#fff;margin-top:4px;">Tu restaurante</div>
+            </div>
+            <div style="padding:12px 20px;">
+              <div style="height:4px;background:#1e1e2e;border-radius:2px;overflow:hidden;">
+                <div id="s2-progress" style="width:0%;height:100%;background:linear-gradient(90deg,#2D1B69,#00D4FF);border-radius:2px;"></div>
+              </div>
+              <div style="font-size:10px;color:#666;margin-top:6px;">2 de 5 pasos</div>
+            </div>
+            <div style="padding:8px 20px;display:flex;flex-direction:column;gap:12px;">
+              <div class="form-field filled">
+                <div class="field-label">Nombre</div>
+                <div class="field-value">La Trattoria Milano</div>
+              </div>
+              <div class="form-field filled">
+                <div class="field-label">Tipo de cocina</div>
+                <div class="field-value">Italiana · Mediterránea</div>
+              </div>
+              <div class="form-field active-field">
+                <div class="field-label">Capacidad</div>
+                <div class="field-value">45 comensales<span class="cursor">|</span></div>
+              </div>
+            </div>
+            <div style="padding:16px 20px;">
+              <div style="background:linear-gradient(135deg,#2D1B69,#00D4FF22);border:1px solid #00D4FF44;border-radius:10px;padding:12px;text-align:center;font-size:13px;font-weight:700;color:#00D4FF;">
+                Continuar →
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         SCENE 3 · ANALYTICS DASHBOARD  (8 – 13s)
+    ═══════════════════════════════════════════ -->
+    <div id="scene-3" class="scene" style="background:#07050f;">
+
+      <div id="s3-header" style="
+        position:absolute; top:60px; left:80px; right:80px;
+        display:flex; justify-content:space-between; align-items:center;
+        opacity:0;
+      ">
+        <div>
+          <div style="font-size:14px;color:#00D4FF;letter-spacing:0.15em;text-transform:uppercase;">Analytics</div>
+          <div style="font-size:48px;font-weight:900;color:#fff;">Panel de Control</div>
+        </div>
+        <div style="font-size:14px;color:#666;text-align:right;">
+          <div style="color:#22c55e;font-size:12px;margin-bottom:4px;">● En vivo</div>
+          Hoy · lunes 19 mayo
+        </div>
+      </div>
+
+      <div id="s3-kpis" style="
+        position:absolute; top:180px; left:80px; right:80px;
+        display:grid; grid-template-columns:repeat(4,1fr); gap:20px;
+        opacity:0;
+      ">
+        <div class="kpi-card">
+          <div class="kpi-label">Ingresos hoy</div>
+          <div class="kpi-value" style="color:#22c55e;">€ 2.840</div>
+          <div class="kpi-delta up">↑ 18% vs ayer</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Comensales</div>
+          <div class="kpi-value">127</div>
+          <div class="kpi-delta up">↑ 12% vs media</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Ticket medio</div>
+          <div class="kpi-value">€ 22,4</div>
+          <div class="kpi-delta up">↑ 5%</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Satisfacción</div>
+          <div class="kpi-value" style="color:#00D4FF;">4.8 ★</div>
+          <div class="kpi-delta" style="color:#666;">+0.3 esta semana</div>
+        </div>
+      </div>
+
+      <div id="s3-chart" style="
+        position:absolute; bottom:60px; left:80px;
+        width:860px; height:340px;
+        background:#0d0a1e; border:1px solid #1e1e2e; border-radius:16px;
+        padding:24px; opacity:0;
+      ">
+        <div style="font-size:14px;color:#aaa;margin-bottom:16px;font-weight:600;">Ingresos por hora</div>
+        <div style="display:flex;align-items:flex-end;gap:10px;height:240px;padding-bottom:28px;">
+          <div class="bar" style="--h:35%;--c:#2D1B69;"><span>9h</span></div>
+          <div class="bar" style="--h:55%;--c:#2D1B69;"><span>10h</span></div>
+          <div class="bar" style="--h:70%;--c:#3d2a80;"><span>11h</span></div>
+          <div class="bar" style="--h:95%;--c:#00D4FF;"><span>12h</span></div>
+          <div class="bar" style="--h:100%;--c:#00D4FF;"><span>13h</span></div>
+          <div class="bar" style="--h:88%;--c:#3d2a80;"><span>14h</span></div>
+          <div class="bar" style="--h:60%;--c:#2D1B69;"><span>15h</span></div>
+          <div class="bar" style="--h:45%;--c:#2D1B69;"><span>16h</span></div>
+          <div class="bar" style="--h:55%;--c:#2D1B69;"><span>17h</span></div>
+          <div class="bar" style="--h:85%;--c:#3d2a80;"><span>18h</span></div>
+          <div class="bar" style="--h:98%;--c:#00D4FF;"><span>19h</span></div>
+          <div class="bar" style="--h:90%;--c:#3d2a80;"><span>20h</span></div>
+        </div>
+      </div>
+
+      <div id="s3-dishes" style="
+        position:absolute; bottom:60px; right:80px;
+        width:780px; height:340px;
+        background:#0d0a1e; border:1px solid #1e1e2e; border-radius:16px;
+        padding:24px; opacity:0;
+      ">
+        <div style="font-size:14px;color:#aaa;margin-bottom:20px;font-weight:600;">Top platos del día</div>
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <div class="dish-row"><span class="dish-rank">1</span><span class="dish-name">Carbonara clásica</span><div class="dish-bar" style="--w:92%;"></div><span class="dish-count">38 pedidos</span></div>
+          <div class="dish-row"><span class="dish-rank">2</span><span class="dish-name">Tiramisú casero</span><div class="dish-bar" style="--w:74%;"></div><span class="dish-count">31</span></div>
+          <div class="dish-row"><span class="dish-rank">3</span><span class="dish-name">Pizza Margherita</span><div class="dish-bar" style="--w:68%;"></div><span class="dish-count">28</span></div>
+          <div class="dish-row"><span class="dish-rank">4</span><span class="dish-name">Risotto funghi</span><div class="dish-bar" style="--w:52%;"></div><span class="dish-count">21</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         SCENE 4 · IA EN ACCIÓN  (13 – 17.5s)
+    ═══════════════════════════════════════════ -->
+    <div id="scene-4" class="scene" style="background:#06030f;">
+
+      <div id="s4-label" style="
+        position:absolute; left:140px; top:220px; width:520px;
+      ">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+          <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#2D1B69,#00D4FF33);border:1px solid #00D4FF44;display:flex;align-items:center;justify-content:center;font-size:22px;">✦</div>
+          <div>
+            <div style="font-size:12px;color:#00D4FF;letter-spacing:0.2em;text-transform:uppercase;">IA QYRO</div>
+            <div style="font-size:14px;color:#666;">Asistente inteligente</div>
+          </div>
+        </div>
+        <div style="font-size:68px;font-weight:900;color:#fff;line-height:1.1;">
+          Decisiones<br><span style="color:#00D4FF;">inteligentes</span>
+        </div>
+        <div style="font-size:22px;color:#aaa;margin-top:20px;line-height:1.5;">
+          La IA analiza tus datos y te recomienda acciones concretas para maximizar ingresos.
+        </div>
+      </div>
+
+      <div id="s4-card" style="
+        position:absolute; right:140px; top:170px; width:580px;
+      ">
+        <div style="background:#0d0a1e;border:1px solid #2D1B69;border-radius:20px;overflow:hidden;">
+          <div style="padding:20px 24px;border-bottom:1px solid #1e1e2e;display:flex;align-items:center;gap:12px;">
+            <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#2D1B69,#00D4FF);display:flex;align-items:center;justify-content:center;font-size:16px;">✦</div>
+            <div>
+              <div style="font-size:13px;font-weight:700;color:#fff;">Recomendación IA</div>
+              <div style="font-size:11px;color:#00D4FF;">Basada en tus datos de hoy</div>
+            </div>
+            <div style="margin-left:auto;font-size:11px;color:#22c55e;">● Activa</div>
+          </div>
+
+          <div id="s4-bubble-1" style="margin:20px 24px 0;background:#12102a;border-radius:12px;padding:16px;opacity:0;">
+            <div style="font-size:11px;color:#666;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.1em;">Oportunidad detectada</div>
+            <div style="font-size:15px;color:#fff;line-height:1.5;">
+              📈 El <strong style="color:#00D4FF;">miércoles 14:00–16:00</strong> tienes ocupación baja. Lanzar una oferta de menú degustación podría generar +€380 extra.
+            </div>
+          </div>
+
+          <div id="s4-bubble-2" style="margin:12px 24px 0;background:#12102a;border-radius:12px;padding:16px;opacity:0;">
+            <div style="font-size:11px;color:#666;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.1em;">Alerta de stock</div>
+            <div style="font-size:15px;color:#fff;line-height:1.5;">
+              ⚠️ La <strong style="color:#f59e0b;">Carbonara</strong> lleva 38 pedidos. Con el ritmo actual, el guanciale se agota en 2h.
+            </div>
+          </div>
+
+          <div id="s4-actions" style="padding:20px 24px;display:flex;gap:12px;opacity:0;">
+            <div style="flex:1;background:linear-gradient(135deg,#2D1B69,#00D4FF22);border:1px solid #00D4FF55;border-radius:10px;padding:12px;text-align:center;font-size:13px;font-weight:700;color:#00D4FF;">
+              Activar oferta ↗
+            </div>
+            <div style="flex:1;background:#1a1a2e;border:1px solid #333;border-radius:10px;padding:12px;text-align:center;font-size:13px;color:#aaa;">
+              Ver más
+            </div>
+          </div>
+        </div>
+
+        <div id="s4-typing" style="margin-top:12px;padding:0 8px;display:flex;align-items:center;gap:8px;opacity:0;">
+          <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#2D1B69,#00D4FF);display:flex;align-items:center;justify-content:center;font-size:12px;">✦</div>
+          <div style="background:#1a1a2e;border-radius:20px;padding:8px 16px;display:flex;gap:4px;align-items:center;">
+            <div class="dot-pulse"></div><div class="dot-pulse" style="animation-delay:0.2s"></div><div class="dot-pulse" style="animation-delay:0.4s"></div>
+          </div>
+          <span style="font-size:12px;color:#555;">QYRO IA está analizando...</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         SCENE 5 · CTA  (17.5 – 20s)
+    ═══════════════════════════════════════════ -->
+    <div id="scene-5" class="scene" style="background:#080412;">
+
+      <div id="s5-glow" style="
+        position:absolute; width:1200px; height:600px;
+        background:radial-gradient(ellipse, rgba(45,27,105,0.5) 0%, transparent 70%);
+        top:240px; left:360px;
+      "></div>
+
+      <div id="s5-content" style="position:absolute;top:0;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+        <div style="font-size:22px;color:#00D4FF;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:24px;">Empieza hoy</div>
+        <div style="font-size:140px;font-weight:900;color:#fff;letter-spacing:-0.04em;line-height:1;">QYRO</div>
+        <div id="s5-rule" style="width:0;height:2px;background:linear-gradient(90deg,transparent,#00D4FF,transparent);margin:24px auto;"></div>
+        <div style="font-size:28px;color:#aaa;margin-bottom:40px;">Gestiona tu restaurante con IA — gratis</div>
+        <div id="s5-cta" style="
+          display:inline-block;
+          background:linear-gradient(135deg,#2D1B69,#00D4FF44);
+          border:1.5px solid #00D4FF;
+          border-radius:50px;
+          padding:20px 60px;
+          font-size:24px;font-weight:700;color:#fff;
+          letter-spacing:0.05em;
+          opacity:0;
+        ">qyro.app &nbsp;→</div>
+      </div>
+    </div>
+
+    <!-- Fade-out overlay -->
+    <div id="black-out" style="
+      position:absolute;top:0;left:0;width:100%;height:100%;
+      background:#000;z-index:200;opacity:0;pointer-events:none;
+    "></div>
+
+    <!-- ═══════════════════════════════════════════ STYLES ═ -->
+    <style>
+      #qyro-graphics {
+        font-family: "Inter", system-ui, sans-serif;
+        color: #fff;
+        overflow: hidden;
+        position: relative;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+      }
+      #scene-1 { opacity: 1; }
+
+      .phone-shell {
+        width: 340px; height: 680px;
+        background: #0d0a1e;
+        border: 2px solid #2D1B69;
+        border-radius: 44px;
+        overflow: hidden;
+        position: relative;
+        box-shadow: 0 0 60px rgba(45,27,105,0.6), 0 0 120px rgba(0,212,255,0.1);
+      }
+      .phone-notch {
+        width: 100px; height: 24px;
+        background: #0a0720;
+        border-radius: 0 0 16px 16px;
+        margin: 0 auto;
+      }
+      .phone-screen { padding: 4px 0 0; }
+      .form-field {
+        background: #12102a;
+        border: 1px solid #1e1e2e;
+        border-radius: 10px;
+        padding: 10px 14px;
+      }
+      .form-field.active-field { border-color: #00D4FF55; }
+      .form-field.filled { border-color: #2D1B6988; }
+      .field-label { font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
+      .field-value { font-size: 13px; color: #fff; font-weight: 600; }
+      .cursor { color: #00D4FF; animation: blink 1s step-end infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+
+      .step-item { display: flex; align-items: center; gap: 14px; font-size: 20px; color: #aaa; }
+      .step-dot { width: 16px; height: 16px; border-radius: 50%; background: #1e1e2e; border: 2px solid #333; flex-shrink: 0; }
+      .step-dot.done { background: #22c55e; border-color: #22c55e; }
+      .step-dot.active { background: #00D4FF; border-color: #00D4FF; box-shadow: 0 0 8px #00D4FF88; }
+
+      .kpi-card {
+        background: #0d0a1e;
+        border: 1px solid #1e1e2e;
+        border-radius: 16px;
+        padding: 24px;
+      }
+      .kpi-label { font-size: 13px; color: #666; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.08em; }
+      .kpi-value { font-size: 40px; font-weight: 900; color: #fff; }
+      .kpi-delta { font-size: 13px; margin-top: 8px; }
+      .kpi-delta.up { color: #22c55e; }
+
+      .bar {
+        flex: 1; height: var(--h, 50%);
+        background: var(--c, #2D1B69);
+        border-radius: 6px 6px 0 0;
+        position: relative;
+      }
+      .bar span {
+        position: absolute; bottom: -22px; left: 50%;
+        transform: translateX(-50%);
+        font-size: 11px; color: #555;
+        white-space: nowrap;
+      }
+
+      .dish-row { display: flex; align-items: center; gap: 12px; }
+      .dish-rank { font-size: 13px; font-weight: 700; color: #555; width: 16px; flex-shrink: 0; }
+      .dish-name { font-size: 15px; color: #fff; width: 160px; flex-shrink: 0; }
+      .dish-bar {
+        flex: 1; height: 8px; border-radius: 4px;
+        background: linear-gradient(90deg, #2D1B69, #00D4FF);
+      }
+      .dish-count { font-size: 12px; color: #555; width: 72px; text-align: right; flex-shrink: 0; }
+
+      .dot-pulse {
+        width: 6px; height: 6px; border-radius: 50%;
+        background: #00D4FF;
+        animation: pulse 1.2s ease-in-out infinite;
+      }
+      @keyframes pulse { 0%,80%,100%{opacity:0.2;transform:scale(0.8)} 40%{opacity:1;transform:scale(1)} }
+    </style>
+
+    <!-- ═══════════════════════════════════════════ TIMELINE ═ -->
+    <script src="../assets/gsap.min.js"></script>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      /* ── Initial states (GSAP owns all transforms) ── */
+      tl.set("#s1-glow",   { scale: 0 }, 0);
+      tl.set("#s1-logo",   { scale: 0.4, opacity: 0 }, 0);
+      tl.set("#s2-label",  { x: -80, opacity: 0 }, 0);
+      tl.set("#s2-phone",  { y: 60, opacity: 0 }, 0);
+      tl.set("#s3-header", { y: -20, opacity: 0 }, 0);
+      tl.set("#s4-label",  { x: -60, opacity: 0 }, 0);
+      tl.set("#s4-card",   { y: 40, opacity: 0 }, 0);
+      tl.set("#s5-glow",   { scale: 0.5, opacity: 0 }, 0);
+      tl.set("#s5-cta",    { scale: 0.9, opacity: 0 }, 0);
+
+      /* Bars and dish bars start at scaleY/scaleX 0 */
+      tl.set(".bar",       { scaleY: 0, transformOrigin: "bottom center" }, 0);
+      tl.set(".dish-bar",  { scaleX: 0, transformOrigin: "left center" }, 0);
+
+      /* ─── SCENE 1: QYRO Intro (0 – 4s) ─── */
+      tl.to("#s1-grid",    { opacity: 1, duration: 0.6 }, 0);
+      tl.fromTo("#s1-glow", { scale: 0 }, { scale: 1.2, duration: 1.2, ease: "power2.out" }, 0.1);
+      tl.fromTo("#s1-logo", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: "back.out(1.4)" }, 0.3);
+      tl.to("#s1-rule",    { width: 400, duration: 0.7, ease: "power2.out" }, 0.9);
+      tl.to("#s1-tagline", { opacity: 1, duration: 0.6 }, 1.2);
+      tl.to(["#s1-dot-tl","#s1-dot-tr","#s1-dot-bl","#s1-dot-br"], { opacity: 1, stagger: 0.1, duration: 0.3 }, 1.4);
+      tl.to("#scene-1",    { opacity: 0, duration: 0.5 }, 3.5);
+
+      /* ─── SCENE 2: Onboarding (4 – 8s) ─── */
+      tl.to("#scene-2",    { opacity: 1, duration: 0.4 }, 3.8);
+      tl.fromTo("#s2-label", { x: -80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 4.0);
+      tl.to("#s2-steps",   { opacity: 1, duration: 0.5 }, 4.6);
+      tl.fromTo("#s2-phone", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "expo.out" }, 4.2);
+      tl.to("#s2-progress", { width: "40%", duration: 1.0, ease: "power2.out" }, 4.5);
+      tl.to("#scene-2",    { opacity: 0, duration: 0.4 }, 7.6);
+
+      /* ─── SCENE 3: Dashboard (8 – 13s) ─── */
+      tl.to("#scene-3",    { opacity: 1, duration: 0.4 }, 7.8);
+      tl.fromTo("#s3-header", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 8.0);
+      tl.to("#s3-kpis",    { opacity: 1, duration: 0.6 }, 8.4);
+      tl.to("#s3-chart",   { opacity: 1, duration: 0.5 }, 8.8);
+      tl.to("#s3-dishes",  { opacity: 1, duration: 0.5 }, 9.0);
+      tl.to(".bar",        { scaleY: 1, stagger: 0.06, duration: 0.5, ease: "back.out(1.2)" }, 9.1);
+      tl.to(".dish-bar",   { scaleX: 1, stagger: 0.1, duration: 0.6, ease: "power2.out" }, 9.4);
+      tl.to("#scene-3",    { opacity: 0, duration: 0.4 }, 12.6);
+
+      /* ─── SCENE 4: IA en Acción (13 – 17.5s) ─── */
+      tl.to("#scene-4",    { opacity: 1, duration: 0.4 }, 12.8);
+      tl.fromTo("#s4-label", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 13.0);
+      tl.to("#s4-typing",  { opacity: 1, duration: 0.4 }, 13.2);
+      tl.fromTo("#s4-card", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "expo.out" }, 13.2);
+      tl.to("#s4-bubble-1",{ opacity: 1, duration: 0.5 }, 13.8);
+      tl.to("#s4-typing",  { opacity: 0, duration: 0.3 }, 14.4);
+      tl.to("#s4-bubble-2",{ opacity: 1, duration: 0.5 }, 14.6);
+      tl.to("#s4-actions", { opacity: 1, duration: 0.4 }, 15.2);
+      tl.to("#scene-4",    { opacity: 0, duration: 0.4 }, 17.1);
+
+      /* ─── SCENE 5: CTA (17.5 – 20s) ─── */
+      tl.to("#scene-5",    { opacity: 1, duration: 0.4 }, 17.3);
+      tl.fromTo("#s5-glow", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.0, ease: "power2.out" }, 17.3);
+      tl.to("#s5-content", { opacity: 1, duration: 0.5 }, 17.5);
+      tl.to("#s5-rule",    { width: 500, duration: 0.6, ease: "power2.out" }, 18.0);
+      tl.fromTo("#s5-cta", { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.4)" }, 18.4);
+
+      /* Final blackout */
+      tl.to("#black-out",  { opacity: 1, duration: 0.4 }, 19.6);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["qyro-graphics"] = tl;
+    </script>
+  </div>
+</template>
