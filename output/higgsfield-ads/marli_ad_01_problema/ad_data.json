@@ -1,0 +1,79 @@
+{
+  "id": "marli_ad_01_problema",
+  "title": "¿Cuántas horas pierdes en esto?",
+  "strategy": "Pain-Agitate-Solve. Ataca el dolor más profundo del psicólogo: el tiempo perdido en administración en lugar de estar con pacientes.",
+  "targetAudience": "Psicólogos en práctica privada, 28-45 años, Latam",
+  "painPoint": "Tareas administrativas que consumen tiempo de atención",
+  "hook": {
+    "visual": "Psicóloga mirando agobiada un montón de papeles y pantalla con agenda desordenada",
+    "text": "¿Cuántas horas pierdes en esto cada semana? 😰",
+    "duration": "3 segundos"
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "duration": "3s",
+      "description": "HOOK: Psicóloga profesional (30-35 años) sentada en escritorio, expresión agotada, rodeada de papeles, mirando pantalla con agenda caótica. Luz de oficina, tarde.",
+      "higgsfieldPrompt": "Professional female psychologist in her 30s sitting at cluttered desk, exhausted expression, surrounded by papers and files, looking at a chaotic computer screen with appointments. Warm office lighting, afternoon light. Close-up shot starting on papers then slowly pulling back to reveal overwhelmed therapist. Cinematic, photorealistic. Color: warm amber tones with harsh office fluorescent contrast.",
+      "motionStyle": "slow_zoom_out",
+      "textOverlay": "¿Cuántas horas pierdes en esto cada semana?"
+    },
+    {
+      "order": 2,
+      "duration": "4s",
+      "description": "AGITATE: Rápida secuencia de dolores — teléfono sonando sin parar, WhatsApp lleno de mensajes de citas, facturación manual.",
+      "higgsfieldPrompt": "Close-up of smartphone screen flooded with WhatsApp messages from patients requesting appointments, unread notifications piling up. Then cut to hand writing appointment schedules manually in paper calendar. Stress-inducing pace. Office environment. High contrast lighting. Cinematic vertical format.",
+      "motionStyle": "dynamic_cuts",
+      "textOverlay": "Citas • Recordatorios • Facturación • Redes sociales"
+    },
+    {
+      "order": 3,
+      "duration": "4s",
+      "description": "SOLVE: MARLI robot aparece en escena, se sienta al escritorio, comienza a organizar todo. El escritorio se ordena mágicamente.",
+      "higgsfieldPrompt": "Shiny red humanoid AI robot with smiley face screen display and \"MARLI\" nameplate on chest, sitting confidently at a clean organized desk. Robot hands typing efficiently on laptop. Desk magically transforms from cluttered to clean and organized. Modern, bright office. Optimistic warm lighting. Cinematic smooth transition.",
+      "motionStyle": "smooth_reveal",
+      "textOverlay": "MARLI lo hace por ti 🤖"
+    },
+    {
+      "order": 4,
+      "duration": "4s",
+      "description": "CTA: La misma psicóloga, ahora relajada y sonriente, en sesión con paciente. Libertad y propósito.",
+      "higgsfieldPrompt": "Same professional female psychologist, now calm and smiling, sitting across from a patient in a comfortable therapy office. Natural light, warm and inviting atmosphere. She is fully present, engaged. The office is clean and organized. Soft bokeh background. Cinematic portrait shot.",
+      "motionStyle": "gentle_push_in",
+      "textOverlay": "Tú con tus pacientes. MARLI con lo demás."
+    }
+  ],
+  "higgsfield": {
+    "style": "cinematic_realistic",
+    "aspectRatio": "9:16",
+    "motionPreset": "smooth_professional",
+    "colorGrading": "warm_professional",
+    "negativePrompt": "cartoon, anime, low quality, blurry, text artifacts, watermark, ugly, deformed"
+  },
+  "copy": {
+    "hook": "¿Cuántas horas pierdes en admin cada semana? 😰",
+    "body": "Los psicólogos más exitosos no trabajan más horas.\n\nUsaron IA para recuperar su tiempo.\n\n✅ Agenda automática 24/7\n✅ Recordatorios por WhatsApp\n✅ Notas de sesión con IA\n✅ Contenido para redes en minutos\n\nMarli Agency automatiza tu consulta para que puedas dedicarte a lo que importa: tus pacientes.",
+    "cta": "👇 Agenda tu demo gratuita hoy",
+    "hashtags": [
+      "#psicologia",
+      "#psicologos",
+      "#salud_mental",
+      "#consultaprivada",
+      "#IA",
+      "#automatizacion",
+      "#marliagency",
+      "#psicologo",
+      "#terapia"
+    ],
+    "instagramCaption": "¿Cuántas horas a la semana pierdes en tareas que no son terapia? 😔\n\nAgenda, recordatorios, notas, facturación, redes sociales...\n\nLos psicólogos que usan IA están recuperando 15+ horas semanales.\n\n🤖 Marli Agency es la agencia de IA diseñada específicamente para psicólogos.\n\nNosotros automatizamos. Tú terapeas.\n\n👇 Link en bio para tu demo gratuita",
+    "metaAdHeadline": "¿Cuántas horas pierde tu consulta en admin?",
+    "metaAdPrimaryText": "Los psicólogos que automatizan con IA recuperan 15+ horas a la semana.\n\nMarli Agency implementa IA en tu consulta en 7 días:\n✅ Agenda automática 24/7\n✅ Recordatorios por WhatsApp\n✅ Notas de sesión inteligentes\n✅ Marketing para redes\n\nDemo gratuita — sin compromiso.",
+    "metaAdDescription": "IA especializada para psicólogos. Demo gratuita esta semana."
+  },
+  "cta": "Agenda tu demo gratuita → marliagency.com",
+  "kpi": [
+    "CTR objetivo: 4-6%",
+    "CPL objetivo: $8-15 USD",
+    "Duración: 15 segundos total"
+  ]
+}

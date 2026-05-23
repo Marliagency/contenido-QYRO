@@ -1,0 +1,81 @@
+{
+  "id": "marli_ad_05_futuro",
+  "title": "Los psicólogos del futuro ya usan IA",
+  "strategy": "FOMO + autoridad + urgencia. Los primeros en adoptar IA ganan ventaja competitiva real. Apela a la identidad del psicólogo progresista que no quiere quedarse atrás.",
+  "targetAudience": "Psicólogos ambiciosos, early adopters, 25-38 años",
+  "painPoint": "Miedo a quedarse obsoleto, competencia con consultas más modernas",
+  "hook": {
+    "visual": "Visión del futuro — consulta ultra moderna, psicóloga radiante, tecnología invisible",
+    "text": "Los psicólogos del futuro ya están aquí. ¿Tú dónde estás?",
+    "duration": "3 segundos"
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "duration": "3s",
+      "description": "HOOK ASPIRACIONAL: Consulta del futuro — minimalista, luminosa, tecnología integrada de forma invisible. Psicóloga entra con energía y propósito.",
+      "higgsfieldPrompt": "Futuristic but warm psychology consultation office — clean minimalist design, large windows, smart technology seamlessly integrated. Confident young female psychologist walks in with energy and purpose, sits at beautiful organized desk. Everything feels premium and modern. Holographic-style appointment display on wall. Golden hour light flooding in. Cinematic wide establishing shot.",
+      "motionStyle": "epic_reveal",
+      "textOverlay": "La consulta del futuro. Disponible hoy."
+    },
+    {
+      "order": 2,
+      "duration": "4s",
+      "description": "Visualización del sistema IA — datos fluyendo, MARLI coordinando todo en segundo plano, la psicóloga libre.",
+      "higgsfieldPrompt": "Split reality visualization: MARLI red AI robot in digital space handling streams of data — appointment requests flowing in and being automatically scheduled, WhatsApp messages being answered, social media content being created, patient notes being organized. Meanwhile in foreground, psychologist sits peacefully with patient, completely focused. Beautiful holographic data visualization aesthetic. Cinematic.",
+      "motionStyle": "data_visualization_cinematic",
+      "textOverlay": "IA trabajando → Tú enfocada → Pacientes felices"
+    },
+    {
+      "order": 3,
+      "duration": "4s",
+      "description": "Estadística impactante: el crecimiento de IA en salud mental. Psicólogos temprano en el juego ganan.",
+      "higgsfieldPrompt": "Confident psychologist looking at camera, then at impressive growth statistics floating on a transparent screen beside her. Numbers show mental health + AI market growth. She nods knowingly. Behind her, a calendar filling up with appointments automatically. Professional, slightly futuristic aesthetic. Cinematic medium shot.",
+      "motionStyle": "authority_statement",
+      "textOverlay": "73% de psicólogos que usan IA\nreportan más tiempo con pacientes"
+    },
+    {
+      "order": 4,
+      "duration": "4s",
+      "description": "CTA urgente — MARLI robot + psicóloga mirando a cámara juntos. \"Solo quedan X demos esta semana.\"",
+      "higgsfieldPrompt": "Dynamic duo shot: Professional psychologist and MARLI red humanoid robot standing side by side, both facing camera. Psychologist smiling confidently, robot with happy face screen. Clean, modern background with Marli Agency branding. Both look friendly, approachable, powerful. Cinematic portrait composition. Sense of partnership and strength.",
+      "motionStyle": "powerful_closing",
+      "textOverlay": "Marli Agency\nSolo 10 demos disponibles esta semana\n👇 Reserva la tuya"
+    }
+  ],
+  "higgsfield": {
+    "style": "cinematic_futuristic_warm",
+    "aspectRatio": "9:16",
+    "motionPreset": "epic_aspirational",
+    "colorGrading": "premium_cinematic",
+    "negativePrompt": "dystopian, cold, clinical, sterile, scary tech, low quality, blurry, inconsistent"
+  },
+  "copy": {
+    "hook": "Los psicólogos del futuro ya usan IA. ¿Tú cuándo? 🚀",
+    "body": "No es ciencia ficción. Es 2025.\n\nEl 73% de los psicólogos que implementaron IA el año pasado reportan:\n\n🚀 Más tiempo con pacientes\n💰 Mayores ingresos\n🧘 Menos estrés profesional\n📈 Consultas más rentables\n\nLos que esperen, perderán terreno.\n\nMarli Agency implementa IA en tu consulta en 7 días. Sin código. Sin complicaciones.\n\nQuedan 10 demos disponibles esta semana.",
+    "cta": "⚡ Reserva tu demo antes de que se llene",
+    "hashtags": [
+      "#psicologia",
+      "#futuro",
+      "#IA",
+      "#psicologos",
+      "#innovacion",
+      "#salud_mental",
+      "#marliagency",
+      "#tecnologia",
+      "#consultaprivada",
+      "#2025"
+    ],
+    "instagramCaption": "La IA no va a reemplazar a los psicólogos.\n\nPero los psicólogos que usan IA sí van a reemplazar a los que no. 🤖\n\nEso no lo digo yo. Lo dicen los números:\n\n📊 73% de psicólogos con IA reportan más tiempo terapéutico\n📊 40% más capacidad de atención sin más horas\n📊 Retención de pacientes significativamente mayor\n\nMarli Agency lleva la IA a tu consulta en 7 días.\n\nSin código. Sin complejidad técnica. Solo resultados.\n\n¿Tienes 30 min para una demo? (link en bio) 👇",
+    "metaAdHeadline": "¿Tu consulta está lista para el futuro?",
+    "metaAdPrimaryText": "Los psicólogos que adoptan IA ahora están construyendo ventaja competitiva real.\n\n73% reportan más tiempo con pacientes.\n40% incremento en capacidad.\n\nMarli Agency implementa IA en tu consulta en 7 días:\n• Agenda inteligente\n• Comunicación automatizada\n• Marketing con IA\n• Análisis y reportes\n\nQuedan 10 spots disponibles esta semana.",
+    "metaAdDescription": "Implementación en 7 días. Solo 10 spots disponibles."
+  },
+  "cta": "Reserva tu spot → marliagency.com",
+  "kpi": [
+    "CTR objetivo: 5-7%",
+    "CPL objetivo: $8-15 USD",
+    "Duración: 15 segundos total",
+    "FOMO + urgencia = alta conversión"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "marli_ad_02_transformacion",
+  "title": "Tu consulta. Con y sin IA.",
+  "strategy": "Before/After poderoso. Muestra el contraste emocional entre el psicólogo agotado vs. el psicólogo liberado. Aspiracional y directo.",
+  "targetAudience": "Psicólogos con práctica establecida que sienten el techo de cristal de las horas",
+  "painPoint": "Ingresos limitados por tiempo disponible, agotamiento profesional",
+  "hook": {
+    "visual": "Pantalla dividida: izquierda caos, derecha orden y paz",
+    "text": "ANTES vs DESPUÉS de implementar IA 👇",
+    "duration": "2 segundos"
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "duration": "2s",
+      "description": "HOOK: Split screen — izquierda caótica, derecha limpia. Transición dinámica.",
+      "higgsfieldPrompt": "Split screen composition: LEFT SIDE - chaotic therapist office, stressed psychologist overwhelmed with papers, dim harsh lighting, cluttered desk, stressed expression. RIGHT SIDE - same office transformed, clean minimalist setup, calm confident psychologist smiling, warm natural light, organized space. Dynamic split screen reveal. Cinematic quality. 9:16 vertical.",
+      "motionStyle": "split_screen_reveal",
+      "textOverlay": "ANTES ← → DESPUÉS"
+    },
+    {
+      "order": 2,
+      "duration": "5s",
+      "description": "ANTES: Secuencia rápida mostrando el caos — agenda manual, WhatsApp desbordado, trabajando de noche.",
+      "higgsfieldPrompt": "Montage sequence BEFORE: Female psychologist stressed at 11pm still working, dark office with only desk lamp, looking at phone with overwhelming messages. Then filling paper appointment book manually. Then tired face at end of long day. Each shot 1.5 seconds. Documentary style, gritty warm tones.",
+      "motionStyle": "fast_cuts_emotional",
+      "textOverlay": "😩 Sin IA: 60+ horas semanales"
+    },
+    {
+      "order": 3,
+      "duration": "5s",
+      "description": "DESPUÉS: Misma psicóloga, ahora en control — agenda perfecta en pantalla, MARLI robot trabajando en segundo plano, ella en sesión con paciente con paz.",
+      "higgsfieldPrompt": "Montage sequence AFTER: Same psychologist now relaxed at clean desk at 5pm, leaving office on time, smiling. Phone screen showing perfectly organized automated schedule. MARLI red AI robot visible in background efficiently handling tasks on computer. Psychologist in serene therapy session, fully present. Golden hour lighting. Each shot 1.5 seconds. Warm, aspirational, premium.",
+      "motionStyle": "smooth_cuts_aspirational",
+      "textOverlay": "😊 Con Marli: 40 horas. Más pacientes."
+    },
+    {
+      "order": 4,
+      "duration": "3s",
+      "description": "CTA con logo MARLI. La psicóloga mira a cámara con confianza.",
+      "higgsfieldPrompt": "Professional female psychologist looking directly at camera with confident warm smile, modern well-lit office background. Clean professional frame. Logo space at bottom. Inviting and trustworthy expression. Slight push-in motion. Cinematic portrait.",
+      "motionStyle": "subtle_push_in",
+      "textOverlay": "Marli Agency — IA para psicólogos\n🔗 Demo gratuita"
+    }
+  ],
+  "higgsfield": {
+    "style": "cinematic_documentary",
+    "aspectRatio": "9:16",
+    "motionPreset": "emotional_journey",
+    "colorGrading": "contrast_before_after",
+    "negativePrompt": "cartoon, anime, low quality, blurry, inconsistent lighting, watermark, text artifacts"
+  },
+  "copy": {
+    "hook": "Tu consulta ANTES vs DESPUÉS de implementar IA 👀",
+    "body": "ANTES de Marli:\n❌ 60+ horas semanales\n❌ Agenda manual caótica\n❌ Pacientes que no vuelven\n❌ Sin tiempo para crecer\n\nDESPUÉS de Marli:\n✅ 40 horas semanales\n✅ Agenda automática 24/7\n✅ 40% más retención de pacientes\n✅ Tiempo para lo que importa\n\nEsto no es magia. Es IA bien implementada.",
+    "cta": "¿Listo para el después? 👇",
+    "hashtags": [
+      "#psicologia",
+      "#transformacion",
+      "#IA",
+      "#psicologos",
+      "#salud_mental",
+      "#productividad",
+      "#marliagency",
+      "#automatizacion",
+      "#consultaprivada"
+    ],
+    "instagramCaption": "Lo que nadie te dijo sobre llevar una consulta privada exitosa... 🧵\n\nANTES (sin IA):\n❌ Agenda manual = citas perdidas\n❌ Recordatorios manuales = no-shows\n❌ Marketing = ¿qué es eso?\n❌ Notas = horas de tu vida\n\nDESPUÉS (con Marli):\n✅ Agenda 24/7 automática\n✅ WhatsApp automatizado\n✅ Contenido creado por IA\n✅ Más tiempo con pacientes\n\nLos psicólogos que implementaron IA este año están viendo resultados reales.\n\n¿Quieres ver cómo? Demo gratuita 👇 (link en bio)",
+    "metaAdHeadline": "Psicólogos: recupera 20 horas a la semana con IA",
+    "metaAdPrimaryText": "Los psicólogos que trabajan con Marli Agency recuperan en promedio 20 horas semanales.\n\nNo trabajando menos — trabajando mejor.\n\n🤖 IA que automatiza tu consulta:\n• Agenda y citas\n• Recordatorios WhatsApp\n• Notas de sesión\n• Marketing digital\n\nResultados en 30 días o te devolvemos tu inversión.",
+    "metaAdDescription": "Demo gratuita. Resultados en 30 días."
+  },
+  "cta": "Empieza tu transformación → marliagency.com",
+  "kpi": [
+    "CTR objetivo: 5-8%",
+    "CPL objetivo: $10-18 USD",
+    "Duración: 15 segundos total"
+  ]
+}

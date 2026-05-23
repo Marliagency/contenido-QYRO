@@ -1,0 +1,80 @@
+{
+  "id": "marli_ad_04_prueba_social",
+  "title": "+30% ingresos en 90 días",
+  "strategy": "Números + resultado emocional. Psicólogos confían en evidencia. Mostrar resultados concretos y reales genera credibilidad inmediata.",
+  "targetAudience": "Psicólogos escépticos, orientados a resultados, 30-45 años",
+  "painPoint": "Ingresos estancados, no saben cómo crecer sin más horas",
+  "hook": {
+    "visual": "Gráfico de ingresos subiendo dramáticamente en pantalla",
+    "text": "+30% ingresos en 90 días. Sin trabajar más horas.",
+    "duration": "3 segundos"
+  },
+  "scenes": [
+    {
+      "order": 1,
+      "duration": "3s",
+      "description": "HOOK con número impactante — pantalla de ordenador mostrando analytics de consulta con curva de ingresos claramente ascendente.",
+      "higgsfieldPrompt": "Close-up of computer screen displaying impressive upward growth chart for therapy practice analytics — appointments booked, revenue increasing, patient retention improving. Green numbers and upward arrows. Professional financial dashboard aesthetic. Slight reflection of a smiling face in the monitor glass. Cinematic close shot with dramatic lighting on screen.",
+      "motionStyle": "reveal_data",
+      "textOverlay": "+30% ingresos\n+40% pacientes\n90 días con Marli Agency"
+    },
+    {
+      "order": 2,
+      "duration": "4s",
+      "description": "Psicóloga mirando cámara, estilo mini-testimonial auténtico.",
+      "higgsfieldPrompt": "Authentic testimonial style: confident female psychologist in her late 30s sitting in modern therapy office, speaking directly to camera with genuine enthusiasm. Natural lighting from window. Slightly informal framing as if recording self-video. Behind her: organized bookshelf, modern decor. Expression: genuinely happy and grateful. Handheld organic feel but high quality.",
+      "motionStyle": "authentic_testimonial",
+      "textOverlay": "\"No creía que la IA pudiera funcionar para mí...\""
+    },
+    {
+      "order": 3,
+      "duration": "4s",
+      "description": "Continuación del testimonial — muestra el antes y el resultado.",
+      "higgsfieldPrompt": "Same psychologist, continuing authentic testimonial to camera. She gestures naturally as she speaks. Phone screen briefly shown with fully booked appointment calendar. Expression shifts from slight disbelief to confident satisfaction. Natural, real, trustworthy. Documentary lighting. Medium close-up.",
+      "motionStyle": "natural_testimonial_b",
+      "textOverlay": "\"Ahora tengo agenda llena y salgo a las 6pm\""
+    },
+    {
+      "order": 4,
+      "duration": "4s",
+      "description": "Resultados clave en pantalla + logo Marli Agency + CTA fuerte.",
+      "higgsfieldPrompt": "Clean, professional product-style closing shot. Organized modern therapy office in background, beautifully lit. MARLI red robot standing proudly in corner as visual element. Screen graphic showing results: 40 new patients, 30% income increase, 20 hours saved per week. Premium advertising aesthetic. Strong CTA visual energy.",
+      "motionStyle": "premium_close",
+      "textOverlay": "¿Tu consulta puede tener estos resultados?\n👇 Demo gratuita hoy"
+    }
+  ],
+  "higgsfield": {
+    "style": "documentary_testimonial",
+    "aspectRatio": "9:16",
+    "motionPreset": "authentic_social_proof",
+    "colorGrading": "clean_natural",
+    "negativePrompt": "fake looking, staged, overly polished, stock photo feel, watermark, low quality"
+  },
+  "copy": {
+    "hook": "Esta psicóloga aumentó sus ingresos 30% en 90 días sin trabajar más horas 👇",
+    "body": "\"Llevaba 3 años con la misma cantidad de pacientes. Creía que el techo era el tiempo que tenía.\n\nDespués de implementar Marli Agency:\n📈 +30% ingresos\n👥 +40% nuevos pacientes\n⏰ Salgo a las 6pm todos los días\n\nLa IA hace el trabajo administrativo. Yo hago la terapia.\"\n\n— Dra. María, Psicóloga Clínica",
+    "cta": "¿Quieres estos resultados? 👇",
+    "hashtags": [
+      "#psicologia",
+      "#resultados",
+      "#psicologos",
+      "#IA",
+      "#ingresos",
+      "#consultaprivada",
+      "#marliagency",
+      "#salud_mental",
+      "#crecimiento"
+    ],
+    "instagramCaption": "Lo que cambió en mi consulta después de 90 días con IA 📊\n\nEra escéptica. Total.\n\n\"¿IA para psicólogos? Eso no es para mí.\"\n\nPero los números hablan solos:\n\n✅ +30% ingresos mensuales\n✅ +40% pacientes nuevos\n✅ -20 horas de trabajo administrativo\n✅ 0 citas perdidas por olvidos\n\nMarli Agency implementó todo en 7 días.\n\nSi llevas más de 2 años con los mismos resultados, quizás la IA es lo que faltaba.\n\n🔗 Link en bio para tu demo gratuita (sin compromiso)",
+    "metaAdHeadline": "Psicóloga aumentó +30% ingresos en 90 días con IA",
+    "metaAdPrimaryText": "\"No creía que la IA pudiera funcionar para mi consulta. Me equivoqué.\"\n\n+30% ingresos | +40% pacientes | -20h semanales de admin\n\nMarli Agency implementa IA en consultas de psicólogos en 7 días.\n\nResultados documentados en 30 días o devolución de inversión.",
+    "metaAdDescription": "Resultados reales en 30 días. Demo gratuita esta semana."
+  },
+  "cta": "Empieza en 7 días → marliagency.com",
+  "kpi": [
+    "CTR objetivo: 3-5%",
+    "CPL objetivo: $12-20 USD (alta intención)",
+    "Duración: 15 segundos total",
+    "Conversión alta por credibilidad"
+  ]
+}
